@@ -1,0 +1,501 @@
+customer_id,company_name,contact_name,email,phone,industry,company_size,plan,city,state,country,signup_date,status,engagement_score
+CUS_0001,Astra Enterprises Pvt Ltd,Mitesh Gandhi,dayamai22@example.com,2141712840,IT Services,Small,Enterprise,Kolkata,West Bengal,India,2025-05-04,Churned,89
+CUS_0002,Bharat Labs Pvt Ltd,Gayathri Rama,zayyansahni@example.org,6235992353,Manufacturing,Small,Pro,Pune,Maharashtra,India,2025-04-24,Inactive,25
+CUS_0003,Pragati Logistics Pvt Ltd,Parth Kar,dhruv90@example.com,05197141232,Manufacturing,Startup,Pro,Kolkata,West Bengal,India,2026-01-18,Inactive,93
+CUS_0004,Astra Systems Pvt Ltd,Ekanta Rao,wahabroy@example.com,0936152898,Manufacturing,Medium,Basic,Indore,Madhya Pradesh,India,2025-12-17,Active,7
+CUS_0005,Urban Industries Pvt Ltd,Jai Sampath,kmander@example.net,04089386026,D2C,Startup,Basic,Gurugram,Haryana,India,2026-02-25,Inactive,64
+CUS_0006,Mahadev Labs Pvt Ltd,Fiyaz Soman,chavvisabharwal@example.com,03057250406,EdTech,Medium,Basic,Mysuru,Karnataka,India,2025-11-03,Active,47
+CUS_0007,Vertex Logistics Pvt Ltd,Om Narang,atwalgavin@example.com,+917198366361,IT Services,Medium,Free,Chennai,Tamil Nadu,India,2026-02-12,Active,39
+CUS_0008,Shree Enterprises Pvt Ltd,Lakshmi Chandra,tdeshmukh@example.org,05650036569,Retail,Small,Pro,Hyderabad,Telangana,India,2025-08-07,Active,13
+CUS_0009,Astra Innovations Pvt Ltd,Pavani Rana,garajason@example.com,02498482955,IT Services,Startup,Enterprise,Jaipur,Rajasthan,India,2026-08-09,Active,90
+CUS_0010,Mahadev Labs Pvt Ltd,Jonathan Oak,regebhavika@example.net,02077591066,FinTech,Enterprise,Free,Lucknow,Uttar Pradesh,India,2024-12-13,Active,24
+CUS_0011,Urban Industries Pvt Ltd,Akshay Walia,dsuri@example.net,+919849118420,Logistics,Enterprise,Free,Noida,Uttar Pradesh,India,2025-10-10,Active,81
+CUS_0012,Mahadev Services Pvt Ltd,Upkaar Buch,sarthak65@example.net,5815611055,Retail,Medium,Pro,Gurugram,Haryana,India,2026-04-21,Active,1
+CUS_0013,Sankalp Innovations Pvt Ltd,Devika Pandit,staneja@example.org,9688948474,Manufacturing,Small,Enterprise,Gurugram,Haryana,India,2024-12-13,Inactive,4
+CUS_0014,Aarav Systems Pvt Ltd,Qadim Sengupta,pingleadweta@example.net,2664567645,D2C,Enterprise,Enterprise,Surat,Gujarat,India,2025-09-07,Active,58
+CUS_0015,Astra Services Pvt Ltd,Umang Gaba,fariq36@example.org,8135743774,EdTech,Medium,Free,Ahmedabad,Gujarat,India,2025-08-25,Inactive,47
+CUS_0016,Shree Logistics Pvt Ltd,Xavier Joshi,chaudharieesha@example.com,+914041989099,Manufacturing,Medium,Enterprise,Chennai,Tamil Nadu,India,2025-01-07,Churned,11
+CUS_0017,Urban Technologies Pvt Ltd,Netra Walla,jsom@example.org,5078291728,Retail,Startup,Free,Noida,Uttar Pradesh,India,2026-09-05,Active,58
+CUS_0018,Prime Services Pvt Ltd,Noah Deshmukh,gaurangkhare@example.net,+915782810643,Manufacturing,Startup,Free,Jaipur,Rajasthan,India,2026-07-06,Inactive,25
+CUS_0019,BluePeak Services Pvt Ltd,Pranit Sehgal,devikahalder@example.org,05374959397,E-commerce,Medium,Free,Chandigarh,Chandigarh,India,2025-04-26,Active,64
+CUS_0020,Zenith Innovations Pvt Ltd,Lavanya Subramaniam,hredhaanvenkataraman@example.org,+910121953156,Logistics,Enterprise,Basic,Chandigarh,Chandigarh,India,2026-10-27,Active,83
+CUS_0021,Bharat Services Pvt Ltd,Upasna Deol,tanaydhawan@example.com,07032288353,E-commerce,Medium,Pro,Noida,Uttar Pradesh,India,2025-02-10,Churned,40
+CUS_0022,Sankalp Technologies Pvt Ltd,Charvi Mistry,rachitchoudhary@example.org,+918661231292,Logistics,Startup,Free,Ahmedabad,Gujarat,India,2025-08-07,Active,85
+CUS_0023,TechNova Services Pvt Ltd,Chaaya Dara,samarth52@example.net,+917572104373,FinTech,Enterprise,Basic,Noida,Uttar Pradesh,India,2026-06-17,Active,81
+CUS_0024,Nexora Labs Pvt Ltd,Ekiya Viswanathan,mukhopadhyaydominic@example.org,+918689329280,EdTech,Small,Free,Jaipur,Rajasthan,India,2025-01-26,Active,72
+CUS_0025,Sankalp Industries Pvt Ltd,Baghyawati Arya,joshuamishra@example.org,9023499635,E-commerce,Small,Basic,Mumbai,Maharashtra,India,2026-04-13,Active,57
+CUS_0026,Indus Labs Pvt Ltd,Oni Goel,peterbakshi@example.com,+911693620198,Logistics,Enterprise,Pro,Delhi,Delhi,India,2026-08-25,Active,20
+CUS_0027,Aarav Systems Pvt Ltd,Hardik Suri,sekhonpranit@example.org,+913634737995,Retail,Startup,Pro,Hyderabad,Telangana,India,2025-10-14,Active,98
+CUS_0028,BluePeak Innovations Pvt Ltd,Devika Sarna,nazarethalexander@example.net,+912801901458,Healthcare,Enterprise,Enterprise,Lucknow,Uttar Pradesh,India,2026-11-07,Active,68
+CUS_0029,Astra Technologies Pvt Ltd,Omaja Sagar,tchawla@example.com,+915583816112,SaaS,Startup,Enterprise,Noida,Uttar Pradesh,India,2025-10-30,Active,17
+CUS_0030,Mahadev Technologies Pvt Ltd,Kamala Varty,daniel04@example.net,1762859139,Retail,Startup,Pro,Ahmedabad,Gujarat,India,2025-10-25,Active,46
+CUS_0031,Shree Labs Pvt Ltd,Sneha Sunder,kritika92@example.net,9889734247,SaaS,Medium,Pro,Kochi,Kerala,India,2025-04-19,Active,97
+CUS_0032,Mahadev Analytics Pvt Ltd,Max Sabharwal,jhalakedwin@example.net,01579031272,Retail,Startup,Free,Kolkata,West Bengal,India,2026-04-03,Active,79
+CUS_0033,Veda Systems Pvt Ltd,Turvi Balakrishnan,bhavanidutta@example.net,00670084138,D2C,Enterprise,Free,Coimbatore,Tamil Nadu,India,2025-10-03,Inactive,24
+CUS_0034,TechNova Labs Pvt Ltd,Atharv Gandhi,vidhi12@example.org,+919273000526,Logistics,Medium,Pro,Kochi,Kerala,India,2026-02-04,Inactive,65
+CUS_0035,Nova Analytics Pvt Ltd,Rishi More,aadicomar@example.com,02621181144,E-commerce,Medium,Pro,Kolkata,West Bengal,India,2025-06-03,Active,4
+CUS_0036,Trinity Services Pvt Ltd,Dhriti Rege,falan40@example.org,+917463865670,EdTech,Small,Basic,Mumbai,Maharashtra,India,2026-04-30,Active,94
+CUS_0037,Aarav Services Pvt Ltd,Arya Mander,daliajanuja@example.com,07295235784,EdTech,Small,Pro,Indore,Madhya Pradesh,India,2025-02-08,Inactive,29
+CUS_0038,TechNova Analytics Pvt Ltd,Tamanna Sangha,narasimhanraghav@example.net,+914835799562,Manufacturing,Medium,Enterprise,Mumbai,Maharashtra,India,2025-01-04,Active,77
+CUS_0039,Trinity Solutions Pvt Ltd,Adya Sarma,indalimani@example.net,3196880164,Manufacturing,Enterprise,Basic,Ahmedabad,Gujarat,India,2025-08-20,Inactive,20
+CUS_0040,Bharat Enterprises Pvt Ltd,Megha Nagar,erajan@example.com,6787837436,Healthcare,Small,Pro,Pune,Maharashtra,India,2025-05-02,Active,12
+CUS_0041,Mahadev Enterprises Pvt Ltd,Ekbal Sekhon,natarajanabdul@example.org,+911674534322,E-commerce,Startup,Basic,Kochi,Kerala,India,2025-04-18,Churned,70
+CUS_0042,Zenith Solutions Pvt Ltd,Daksh Manda,narasimhansuhani@example.org,01408121741,EdTech,Enterprise,Basic,Jaipur,Rajasthan,India,2026-03-21,Active,74
+CUS_0043,Shree Enterprises Pvt Ltd,Advaith Gokhale,sguha@example.org,09606719275,Manufacturing,Medium,Pro,Coimbatore,Tamil Nadu,India,2025-01-21,Active,95
+CUS_0044,Zenith Solutions Pvt Ltd,Gaurav Dubey,bathindira@example.org,04937176952,D2C,Small,Free,Pune,Maharashtra,India,2026-04-16,Active,39
+CUS_0045,Krishna Technologies Pvt Ltd,Maya Sharma,umukherjee@example.net,3959284572,FinTech,Enterprise,Free,Lucknow,Uttar Pradesh,India,2026-07-18,Active,12
+CUS_0046,Sankalp Systems Pvt Ltd,Hema Munshi,dayita07@example.org,01809707925,EdTech,Enterprise,Free,Kolkata,West Bengal,India,2025-02-18,Active,34
+CUS_0047,Nexora Innovations Pvt Ltd,Bhavna Khanna,bobalmitali@example.net,07758254430,Retail,Startup,Pro,Chennai,Tamil Nadu,India,2026-07-17,Active,28
+CUS_0048,Nexora Enterprises Pvt Ltd,Ranveer Muni,toorbalhaar@example.net,02611909469,EdTech,Medium,Basic,Indore,Madhya Pradesh,India,2026-06-08,Churned,38
+CUS_0049,Aarav Technologies Pvt Ltd,Wahab Madan,jsen@example.net,09117014366,D2C,Startup,Free,Ahmedabad,Gujarat,India,2025-01-03,Active,67
+CUS_0050,Sankalp Enterprises Pvt Ltd,Geetika Sharaf,shravya47@example.com,+917740816457,FinTech,Medium,Pro,Surat,Gujarat,India,2025-12-28,Active,58
+CUS_0051,Indus Industries Pvt Ltd,Arjun Patla,apant@example.com,00848342921,FinTech,Small,Free,Ahmedabad,Gujarat,India,2025-12-25,Active,69
+CUS_0052,BluePeak Innovations Pvt Ltd,Chaitaly Ganesh,pwagle@example.net,+917663142636,E-commerce,Enterprise,Enterprise,Bhubaneswar,Odisha,India,2026-07-06,Active,47
+CUS_0053,Vertex Industries Pvt Ltd,Mohini Manda,yjoshi@example.org,03786076399,Logistics,Medium,Enterprise,Surat,Gujarat,India,2025-03-10,Active,59
+CUS_0054,Prime Systems Pvt Ltd,Vaishnavi Kaur,balendraganesan@example.com,02848002219,D2C,Small,Free,Bhubaneswar,Odisha,India,2024-12-12,Active,57
+CUS_0055,Pragati Systems Pvt Ltd,Zarna Wason,wridesh23@example.com,09619786245,IT Services,Medium,Basic,Lucknow,Uttar Pradesh,India,2026-01-31,Inactive,21
+CUS_0056,Trinity Systems Pvt Ltd,Qasim Ghosh,nehasingh@example.org,1126356406,EdTech,Medium,Free,Mumbai,Maharashtra,India,2025-01-28,Churned,98
+CUS_0057,Aarav Services Pvt Ltd,Yashodhara Kadakia,amrita36@example.com,7334430734,SaaS,Enterprise,Basic,Gurugram,Haryana,India,2025-04-16,Churned,59
+CUS_0058,Krishna Logistics Pvt Ltd,Girindra Narayan,wshah@example.org,+919885826943,SaaS,Small,Enterprise,Gurugram,Haryana,India,2025-01-31,Churned,81
+CUS_0059,Aarav Industries Pvt Ltd,Girish Mangat,siyadash@example.net,8153197655,SaaS,Medium,Basic,Lucknow,Uttar Pradesh,India,2025-06-30,Active,87
+CUS_0060,Astra Solutions Pvt Ltd,Keya Patil,noahagate@example.com,8742919526,SaaS,Enterprise,Free,Nagpur,Maharashtra,India,2026-03-14,Active,34
+CUS_0061,Urban Services Pvt Ltd,Jagrati Dave,arin91@example.com,5294567820,Retail,Startup,Pro,Noida,Uttar Pradesh,India,2026-03-10,Active,90
+CUS_0062,Bharat Systems Pvt Ltd,Pratyush Gopal,wnarang@example.net,7254123233,D2C,Enterprise,Basic,Bengaluru,Karnataka,India,2025-02-11,Active,56
+CUS_0063,BluePeak Analytics Pvt Ltd,Osha Padmanabhan,majumdarvincent@example.org,03953014442,Manufacturing,Medium,Basic,Noida,Uttar Pradesh,India,2025-12-02,Active,83
+CUS_0064,BluePeak Labs Pvt Ltd,Gayathri Dutt,anamikaagarwal@example.org,01357024496,D2C,Small,Enterprise,Noida,Uttar Pradesh,India,2025-11-27,Active,23
+CUS_0065,Nexora Systems Pvt Ltd,Wishi Bhatnagar,kumergeetika@example.com,07396388818,Retail,Medium,Free,Jaipur,Rajasthan,India,2025-06-21,Active,37
+CUS_0066,Astra Technologies Pvt Ltd,Hardik Bora,ranazayan@example.com,+917559879729,Manufacturing,Small,Basic,Coimbatore,Tamil Nadu,India,2026-08-18,Active,55
+CUS_0067,Indus Logistics Pvt Ltd,Falguni Kothari,devansh58@example.net,05093718366,Healthcare,Enterprise,Enterprise,Bhubaneswar,Odisha,India,2026-05-02,Active,81
+CUS_0068,Shree Analytics Pvt Ltd,Jagvi Kunda,laksh35@example.net,+918423918503,FinTech,Enterprise,Basic,Mumbai,Maharashtra,India,2025-05-19,Active,91
+CUS_0069,Aarav Services Pvt Ltd,Odika Soni,ubehl@example.org,01929212565,EdTech,Medium,Pro,Surat,Gujarat,India,2026-10-01,Churned,86
+CUS_0070,Astra Systems Pvt Ltd,Jhalak Anne,amistry@example.org,+919683290374,E-commerce,Startup,Basic,Chennai,Tamil Nadu,India,2026-01-13,Active,70
+CUS_0071,TechNova Logistics Pvt Ltd,Xiti Date,echakrabarti@example.com,0520154221,Logistics,Medium,Free,Kochi,Kerala,India,2025-10-22,Active,94
+CUS_0072,Nexora Technologies Pvt Ltd,Mitesh Hari,vloke@example.com,+919253251495,D2C,Medium,Basic,Nagpur,Maharashtra,India,2026-09-02,Active,52
+CUS_0073,Krishna Industries Pvt Ltd,Darsh Dhar,owenbadami@example.net,+919685369876,Manufacturing,Startup,Basic,Kochi,Kerala,India,2026-06-16,Churned,45
+CUS_0074,Aarav Innovations Pvt Ltd,Anamika Nagi,chadgaurav@example.org,9723767248,D2C,Startup,Pro,Nagpur,Maharashtra,India,2025-11-30,Churned,4
+CUS_0075,Prime Systems Pvt Ltd,Yashoda Bhakta,chasmumkaur@example.com,3495827372,E-commerce,Startup,Pro,Jaipur,Rajasthan,India,2026-02-05,Active,81
+CUS_0076,Indus Systems Pvt Ltd,Hardik Shetty,samakshpandya@example.com,02280467475,SaaS,Small,Free,Kochi,Kerala,India,2025-11-23,Active,65
+CUS_0077,Astra Services Pvt Ltd,Girindra Kuruvilla,hemanidass@example.net,00572649700,IT Services,Medium,Pro,Mysuru,Karnataka,India,2026-07-27,Active,72
+CUS_0078,Nova Technologies Pvt Ltd,Lipika Rana,zlall@example.org,+912857526266,EdTech,Enterprise,Free,Mumbai,Maharashtra,India,2026-06-10,Churned,18
+CUS_0079,Nova Technologies Pvt Ltd,Lucky Uppal,fnagarajan@example.com,06570995337,D2C,Medium,Basic,Mysuru,Karnataka,India,2025-11-27,Active,39
+CUS_0080,Sankalp Solutions Pvt Ltd,Xalak Soni,dnigam@example.com,8358230167,IT Services,Startup,Free,Surat,Gujarat,India,2025-03-20,Active,30
+CUS_0081,Trinity Labs Pvt Ltd,Adweta Raja,pillayaachal@example.com,2570573022,E-commerce,Small,Pro,Kochi,Kerala,India,2025-03-07,Inactive,50
+CUS_0082,Shree Labs Pvt Ltd,Oeshi Raju,dhruvboase@example.net,07002383765,FinTech,Medium,Pro,Ahmedabad,Gujarat,India,2025-04-27,Active,31
+CUS_0083,Prime Industries Pvt Ltd,Oeshi Modi,shivanshloke@example.net,7282839449,Healthcare,Enterprise,Basic,Kolkata,West Bengal,India,2025-08-23,Active,12
+CUS_0084,Urban Services Pvt Ltd,Alexander Sankaran,zmaster@example.net,+919911123522,E-commerce,Startup,Basic,Coimbatore,Tamil Nadu,India,2025-11-24,Active,6
+CUS_0085,Mahadev Innovations Pvt Ltd,Mitesh Amble,taraindrajit@example.net,+913347621220,EdTech,Startup,Pro,Ahmedabad,Gujarat,India,2026-08-05,Inactive,51
+CUS_0086,Pragati Analytics Pvt Ltd,Vasana Mutti,krishnagala@example.net,3994598480,Logistics,Medium,Basic,Ahmedabad,Gujarat,India,2025-05-10,Active,24
+CUS_0087,Urban Innovations Pvt Ltd,Kamya Sahni,jason03@example.com,+914489998212,IT Services,Small,Free,Noida,Uttar Pradesh,India,2026-09-10,Churned,93
+CUS_0088,Sankalp Solutions Pvt Ltd,Pahal Sibal,bhavinijain@example.com,3329895902,EdTech,Medium,Pro,Delhi,Delhi,India,2025-05-14,Active,36
+CUS_0089,Astra Analytics Pvt Ltd,Vasudha Ram,csule@example.org,+913647383787,IT Services,Small,Enterprise,Bengaluru,Karnataka,India,2025-06-16,Active,27
+CUS_0090,Nova Innovations Pvt Ltd,Noah Goswami,yashoda10@example.net,4084876010,Logistics,Enterprise,Enterprise,Noida,Uttar Pradesh,India,2026-01-15,Active,80
+CUS_0091,Zenith Solutions Pvt Ltd,Yochana Rout,uswamy@example.com,+919559453289,Healthcare,Small,Basic,Chennai,Tamil Nadu,India,2026-01-31,Active,81
+CUS_0092,Nexora Analytics Pvt Ltd,Rehaan Savant,neha03@example.net,+914491410259,FinTech,Small,Enterprise,Kochi,Kerala,India,2026-09-22,Active,71
+CUS_0093,Pragati Technologies Pvt Ltd,Kevin Chada,waliikshita@example.org,08170133543,E-commerce,Medium,Pro,Chandigarh,Chandigarh,India,2025-06-25,Inactive,44
+CUS_0094,Shree Services Pvt Ltd,Damyanti Bail,chaudhaririya@example.com,4313713547,FinTech,Small,Free,Jaipur,Rajasthan,India,2025-04-03,Active,38
+CUS_0095,BluePeak Systems Pvt Ltd,Leela Randhawa,prakashaarush@example.com,0101708845,Logistics,Medium,Enterprise,Lucknow,Uttar Pradesh,India,2025-12-09,Active,43
+CUS_0096,Urban Innovations Pvt Ltd,Urmi Bhavsar,vidhisinha@example.com,01961927894,E-commerce,Medium,Free,Kochi,Kerala,India,2025-09-06,Churned,1
+CUS_0097,Trinity Labs Pvt Ltd,Janaki Sachdeva,thamanvasana@example.org,04605146201,IT Services,Enterprise,Free,Delhi,Delhi,India,2026-04-29,Churned,11
+CUS_0098,Astra Innovations Pvt Ltd,Irya Bhasin,turvichar@example.org,02721460434,EdTech,Startup,Basic,Noida,Uttar Pradesh,India,2025-11-28,Active,51
+CUS_0099,Shree Enterprises Pvt Ltd,Dakshesh Nadig,pauvinaya@example.net,02607592386,Manufacturing,Small,Pro,Nagpur,Maharashtra,India,2025-11-13,Inactive,100
+CUS_0100,Shree Logistics Pvt Ltd,Nilima Minhas,shankervincent@example.net,+918599098764,FinTech,Small,Free,Bengaluru,Karnataka,India,2026-06-26,Inactive,11
+CUS_0101,Trinity Analytics Pvt Ltd,Orinder Mander,gaurangichandran@example.net,+911589110707,E-commerce,Medium,Pro,Noida,Uttar Pradesh,India,2025-06-12,Active,6
+CUS_0102,Zenith Innovations Pvt Ltd,Hemang Modi,ati95@example.net,7720784118,SaaS,Startup,Pro,Coimbatore,Tamil Nadu,India,2025-08-02,Active,21
+CUS_0103,Sankalp Industries Pvt Ltd,Adweta Chadha,vinaya40@example.org,+917896615368,E-commerce,Small,Basic,Bhubaneswar,Odisha,India,2025-02-02,Active,41
+CUS_0104,Aarav Analytics Pvt Ltd,Chakrika Ramakrishnan,solankigaurika@example.com,6175751603,FinTech,Medium,Basic,Coimbatore,Tamil Nadu,India,2026-01-21,Active,66
+CUS_0105,Pragati Enterprises Pvt Ltd,Kashvi Gandhi,dnarayanan@example.net,09008599480,FinTech,Startup,Basic,Coimbatore,Tamil Nadu,India,2025-06-08,Active,2
+CUS_0106,Indus Solutions Pvt Ltd,Amruta Patel,chakradev49@example.com,+915452756329,D2C,Enterprise,Basic,Mumbai,Maharashtra,India,2026-02-06,Churned,77
+CUS_0107,Nexora Systems Pvt Ltd,Nikita Varghese,isaiahrattan@example.org,03657364229,IT Services,Enterprise,Pro,Kolkata,West Bengal,India,2025-06-14,Active,64
+CUS_0108,Krishna Logistics Pvt Ltd,Isha Kapadia,gshah@example.com,+916942090999,Manufacturing,Enterprise,Free,Lucknow,Uttar Pradesh,India,2025-10-23,Active,19
+CUS_0109,Sankalp Industries Pvt Ltd,Raagini Bhardwaj,bhayre@example.com,+912668951517,Healthcare,Medium,Pro,Jaipur,Rajasthan,India,2026-03-30,Active,12
+CUS_0110,Astra Systems Pvt Ltd,Rajeshri Sankar,sudiksha34@example.org,3971386399,Manufacturing,Medium,Enterprise,Chandigarh,Chandigarh,India,2026-05-13,Active,67
+CUS_0111,Aarav Systems Pvt Ltd,Matthew Chaudhary,stoor@example.net,1821832929,E-commerce,Small,Enterprise,Jaipur,Rajasthan,India,2025-01-11,Active,21
+CUS_0112,Astra Labs Pvt Ltd,Anvi Contractor,zinal43@example.org,4293498705,FinTech,Medium,Enterprise,Bhubaneswar,Odisha,India,2025-05-20,Active,33
+CUS_0113,Shree Systems Pvt Ltd,Tanish Mitra,jairaj21@example.org,4340802834,Healthcare,Medium,Basic,Kochi,Kerala,India,2026-02-06,Active,94
+CUS_0114,Indus Enterprises Pvt Ltd,Timothy De,finn48@example.net,+919075344548,EdTech,Small,Enterprise,Coimbatore,Tamil Nadu,India,2025-12-16,Inactive,7
+CUS_0115,Nova Labs Pvt Ltd,Tara Konda,jairaj97@example.org,8152385377,Healthcare,Enterprise,Free,Nagpur,Maharashtra,India,2025-08-14,Inactive,64
+CUS_0116,Zenith Solutions Pvt Ltd,Vanya Sane,champak45@example.com,+911670530769,E-commerce,Enterprise,Pro,Gurugram,Haryana,India,2026-04-25,Active,45
+CUS_0117,Nova Technologies Pvt Ltd,Aradhana Anand,kbasu@example.com,+910831028170,SaaS,Medium,Pro,Jaipur,Rajasthan,India,2025-02-17,Active,29
+CUS_0118,BluePeak Industries Pvt Ltd,Kala Saran,narulazashil@example.net,5813693559,Logistics,Small,Enterprise,Bhubaneswar,Odisha,India,2025-03-28,Inactive,46
+CUS_0119,TechNova Technologies Pvt Ltd,Isaac Dani,jatin27@example.com,09132759503,Retail,Medium,Basic,Jaipur,Rajasthan,India,2025-09-29,Active,49
+CUS_0120,Vertex Solutions Pvt Ltd,Jhalak Tara,cedwin@example.com,+919477860503,EdTech,Medium,Enterprise,Chennai,Tamil Nadu,India,2026-01-21,Active,35
+CUS_0121,Krishna Services Pvt Ltd,Kala Wagle,mistryaadhya@example.net,2980268857,Manufacturing,Small,Enterprise,Chennai,Tamil Nadu,India,2025-06-09,Inactive,43
+CUS_0122,Mahadev Analytics Pvt Ltd,Harita Kale,qushi61@example.org,+915266036794,D2C,Startup,Pro,Coimbatore,Tamil Nadu,India,2025-12-29,Active,94
+CUS_0123,Astra Technologies Pvt Ltd,Wyatt Bakshi,anushalad@example.com,+914218480552,Manufacturing,Startup,Basic,Delhi,Delhi,India,2026-05-01,Active,32
+CUS_0124,Vertex Logistics Pvt Ltd,Nakul Lall,ekaraj27@example.com,7035548128,D2C,Medium,Enterprise,Noida,Uttar Pradesh,India,2025-11-11,Active,23
+CUS_0125,Sankalp Services Pvt Ltd,Osha Dube,knarayan@example.org,+912130092681,EdTech,Startup,Basic,Chennai,Tamil Nadu,India,2024-11-28,Active,56
+CUS_0126,TechNova Labs Pvt Ltd,Devika Guha,aluthra@example.com,+910545145017,IT Services,Enterprise,Pro,Indore,Madhya Pradesh,India,2026-03-24,Active,74
+CUS_0127,Vertex Technologies Pvt Ltd,Kai Suri,hiral46@example.net,7367478900,E-commerce,Small,Free,Hyderabad,Telangana,India,2026-10-27,Inactive,80
+CUS_0128,Astra Technologies Pvt Ltd,Elijah Malhotra,hardikdayal@example.org,5404903078,Manufacturing,Enterprise,Free,Lucknow,Uttar Pradesh,India,2026-08-25,Active,43
+CUS_0129,Mahadev Innovations Pvt Ltd,Saanvi Narang,shivanichaudhuri@example.net,7924855543,Retail,Small,Basic,Gurugram,Haryana,India,2026-03-30,Active,99
+CUS_0130,Pragati Services Pvt Ltd,Balendra Kakar,logan13@example.net,8531690014,Retail,Enterprise,Enterprise,Surat,Gujarat,India,2026-06-06,Churned,94
+CUS_0131,Nexora Solutions Pvt Ltd,Gaurav Om,ymani@example.com,1406534173,IT Services,Enterprise,Pro,Delhi,Delhi,India,2025-11-05,Active,23
+CUS_0132,Trinity Analytics Pvt Ltd,Arjun Dara,sunderyagnesh@example.com,00164566849,E-commerce,Small,Basic,Delhi,Delhi,India,2026-01-29,Active,52
+CUS_0133,Bharat Systems Pvt Ltd,Azad Pal,waida46@example.com,01489335634,E-commerce,Small,Pro,Pune,Maharashtra,India,2026-06-09,Active,4
+CUS_0134,Sankalp Innovations Pvt Ltd,Viraj Raman,choudharyoni@example.com,09322811189,Manufacturing,Startup,Enterprise,Kolkata,West Bengal,India,2025-05-12,Active,40
+CUS_0135,TechNova Innovations Pvt Ltd,Ridhi Kar,devansh21@example.com,+914295370368,FinTech,Enterprise,Free,Mysuru,Karnataka,India,2026-08-13,Active,86
+CUS_0136,Indus Innovations Pvt Ltd,Ishwar Kanda,shethsathvik@example.com,0954835586,IT Services,Small,Basic,Nagpur,Maharashtra,India,2025-05-07,Inactive,1
+CUS_0137,Prime Labs Pvt Ltd,Meghana Bala,waidasetty@example.org,+917933887312,SaaS,Medium,Free,Coimbatore,Tamil Nadu,India,2026-06-30,Active,41
+CUS_0138,Mahadev Enterprises Pvt Ltd,Frado Tata,jdevi@example.com,01559662359,FinTech,Enterprise,Pro,Mumbai,Maharashtra,India,2025-05-10,Active,85
+CUS_0139,Indus Solutions Pvt Ltd,Arunima Warrior,udarsh63@example.net,06165837910,Manufacturing,Small,Enterprise,Kochi,Kerala,India,2026-01-18,Active,21
+CUS_0140,Nexora Technologies Pvt Ltd,Parth Pant,advaithsahota@example.org,5755377775,SaaS,Small,Enterprise,Gurugram,Haryana,India,2026-04-15,Active,75
+CUS_0141,Prime Logistics Pvt Ltd,Anya Chakrabarti,ishwar43@example.com,6972240758,D2C,Enterprise,Basic,Chandigarh,Chandigarh,India,2026-09-02,Inactive,81
+CUS_0142,Urban Labs Pvt Ltd,Krishna Kalita,balvan37@example.com,8602878498,IT Services,Startup,Pro,Mumbai,Maharashtra,India,2025-08-16,Inactive,46
+CUS_0143,Bharat Innovations Pvt Ltd,Frederick Memon,patrickbatta@example.org,5963898671,EdTech,Startup,Basic,Mysuru,Karnataka,India,2026-06-03,Active,83
+CUS_0144,Mahadev Logistics Pvt Ltd,Gunbir Kade,lopa32@example.org,9632749903,D2C,Small,Basic,Jaipur,Rajasthan,India,2026-11-11,Active,84
+CUS_0145,Vertex Services Pvt Ltd,Wriddhish Dey,aayush25@example.net,5813545813,Manufacturing,Enterprise,Pro,Hyderabad,Telangana,India,2025-11-22,Active,97
+CUS_0146,Krishna Analytics Pvt Ltd,Nakul Chakrabarti,harrisonsood@example.org,0625872909,IT Services,Medium,Pro,Mumbai,Maharashtra,India,2025-09-03,Active,26
+CUS_0147,Nova Analytics Pvt Ltd,Vincent Biswas,wablearin@example.org,7937897838,Logistics,Medium,Basic,Chandigarh,Chandigarh,India,2026-11-19,Active,13
+CUS_0148,Bharat Systems Pvt Ltd,Omaja Patla,sethiisaiah@example.com,+915692707363,SaaS,Small,Basic,Hyderabad,Telangana,India,2026-05-29,Active,89
+CUS_0149,Sankalp Industries Pvt Ltd,Aadhya Bhakta,nandinidatta@example.net,00084663970,SaaS,Enterprise,Free,Delhi,Delhi,India,2026-04-23,Active,5
+CUS_0150,Astra Industries Pvt Ltd,Maya Bakshi,dubeyhredhaan@example.org,1387589073,D2C,Startup,Basic,Indore,Madhya Pradesh,India,2026-03-15,Active,47
+CUS_0151,Krishna Industries Pvt Ltd,Mohini Varty,chamelikrishnan@example.net,9536315089,Healthcare,Enterprise,Enterprise,Kolkata,West Bengal,India,2025-05-30,Active,97
+CUS_0152,BluePeak Industries Pvt Ltd,Yashodhara Sanghvi,advikvig@example.com,+916881530032,FinTech,Startup,Free,Chennai,Tamil Nadu,India,2026-04-20,Active,54
+CUS_0153,Trinity Labs Pvt Ltd,Bhavini Wali,vedikasachar@example.org,0323106352,Logistics,Small,Basic,Surat,Gujarat,India,2026-11-20,Churned,94
+CUS_0154,Krishna Services Pvt Ltd,Jatin Varty,siddharth18@example.org,+915851029906,EdTech,Medium,Free,Hyderabad,Telangana,India,2025-11-21,Active,66
+CUS_0155,Mahadev Logistics Pvt Ltd,Tejas Edwin,mandaadvika@example.org,3635974735,D2C,Small,Enterprise,Pune,Maharashtra,India,2026-04-08,Churned,3
+CUS_0156,Indus Technologies Pvt Ltd,Kashvi Chand,daraayush@example.net,02808528698,IT Services,Startup,Enterprise,Gurugram,Haryana,India,2025-09-13,Active,28
+CUS_0157,Zenith Services Pvt Ltd,Vedika Ramachandran,chaudhrydhruv@example.org,+911833340412,Retail,Medium,Basic,Chennai,Tamil Nadu,India,2025-07-17,Active,92
+CUS_0158,Pragati Labs Pvt Ltd,Chandresh Sandal,urishilla87@example.net,03527435107,D2C,Enterprise,Free,Ahmedabad,Gujarat,India,2026-09-16,Churned,68
+CUS_0159,Mahadev Services Pvt Ltd,Timothy Chanda,upadhritiarora@example.net,+918531258933,Healthcare,Enterprise,Basic,Noida,Uttar Pradesh,India,2026-05-22,Active,71
+CUS_0160,Veda Enterprises Pvt Ltd,Thomas Chandran,mnayar@example.com,09689742096,Retail,Small,Basic,Mysuru,Karnataka,India,2025-09-08,Active,94
+CUS_0161,Krishna Solutions Pvt Ltd,Idika Mukherjee,pboase@example.org,+917982038562,Logistics,Medium,Free,Gurugram,Haryana,India,2026-07-06,Active,21
+CUS_0162,Sankalp Industries Pvt Ltd,Triveni Parmar,korpaladya@example.org,1037352899,D2C,Startup,Enterprise,Lucknow,Uttar Pradesh,India,2025-09-13,Active,61
+CUS_0163,Urban Technologies Pvt Ltd,Christopher Chopra,udarshthakkar@example.net,05925243789,SaaS,Enterprise,Pro,Kolkata,West Bengal,India,2025-08-19,Active,27
+CUS_0164,Krishna Solutions Pvt Ltd,Rehaan Devi,narasimhanlibni@example.net,+914724155605,SaaS,Startup,Pro,Bengaluru,Karnataka,India,2024-12-24,Active,29
+CUS_0165,Nexora Technologies Pvt Ltd,Edhitha Jaggi,pagarwal@example.com,02961880906,Logistics,Small,Basic,Indore,Madhya Pradesh,India,2026-01-16,Active,72
+CUS_0166,TechNova Labs Pvt Ltd,Yatin Chahal,shettyunni@example.org,0474714113,Manufacturing,Startup,Enterprise,Mysuru,Karnataka,India,2026-09-28,Active,92
+CUS_0167,Veda Industries Pvt Ltd,Irya Bobal,rajahritik@example.net,07852683910,Manufacturing,Medium,Basic,Lucknow,Uttar Pradesh,India,2026-03-04,Active,85
+CUS_0168,Nexora Logistics Pvt Ltd,Raghav Shan,chandatheodore@example.net,8091214069,IT Services,Startup,Pro,Delhi,Delhi,India,2025-11-24,Inactive,28
+CUS_0169,Astra Technologies Pvt Ltd,Ekansh Batra,balvan81@example.org,05710730337,Logistics,Startup,Pro,Chennai,Tamil Nadu,India,2026-01-20,Active,74
+CUS_0170,Urban Industries Pvt Ltd,Bhavna Golla,singhalaarnav@example.org,01596324858,D2C,Medium,Free,Coimbatore,Tamil Nadu,India,2026-07-05,Active,60
+CUS_0171,Urban Industries Pvt Ltd,Quincy Bala,bhavikamorar@example.org,09183247248,E-commerce,Small,Free,Mumbai,Maharashtra,India,2026-07-02,Active,77
+CUS_0172,Prime Services Pvt Ltd,Imaran Sami,gdalia@example.net,+919201928549,EdTech,Medium,Free,Gurugram,Haryana,India,2026-10-20,Active,75
+CUS_0173,Pragati Solutions Pvt Ltd,Shaurya Karnik,sanghajanya@example.org,7119192486,Healthcare,Small,Free,Surat,Gujarat,India,2026-02-20,Active,77
+CUS_0174,Pragati Industries Pvt Ltd,Gaurangi Goswami,masterneelima@example.org,05843958648,D2C,Medium,Enterprise,Kolkata,West Bengal,India,2025-01-05,Active,61
+CUS_0175,TechNova Logistics Pvt Ltd,Hema Minhas,ibanik@example.org,+910937821298,Healthcare,Startup,Enterprise,Mumbai,Maharashtra,India,2026-11-19,Active,93
+CUS_0176,Astra Solutions Pvt Ltd,Amaira Oommen,madanfalak@example.org,04504266828,EdTech,Small,Pro,Chandigarh,Chandigarh,India,2025-05-21,Active,41
+CUS_0177,Veda Technologies Pvt Ltd,Wazir Mohan,bhavani77@example.com,04349646706,IT Services,Medium,Pro,Noida,Uttar Pradesh,India,2026-04-02,Active,91
+CUS_0178,Bharat Innovations Pvt Ltd,Ayaan Barad,jasmitrau@example.net,2931738502,D2C,Small,Free,Kochi,Kerala,India,2025-07-08,Active,74
+CUS_0179,Aarav Analytics Pvt Ltd,Amol Karan,mangatvedant@example.org,0772386897,IT Services,Enterprise,Basic,Gurugram,Haryana,India,2026-05-24,Active,29
+CUS_0180,Aarav Services Pvt Ltd,Jackson Padmanabhan,rmittal@example.net,+915735133460,FinTech,Medium,Free,Surat,Gujarat,India,2025-12-13,Active,92
+CUS_0181,Krishna Enterprises Pvt Ltd,Vihaan Shan,balazashil@example.net,02148344174,Retail,Enterprise,Free,Jaipur,Rajasthan,India,2025-10-27,Active,47
+CUS_0182,Shree Systems Pvt Ltd,Keya Lala,yashbansal@example.org,09796581672,IT Services,Enterprise,Pro,Hyderabad,Telangana,India,2025-05-28,Active,53
+CUS_0183,Shree Systems Pvt Ltd,Yashodhara Sagar,falanratti@example.net,+915766697783,Retail,Small,Free,Bhubaneswar,Odisha,India,2025-12-17,Churned,18
+CUS_0184,Veda Enterprises Pvt Ltd,Chakradhar Edwin,aarnav20@example.org,+915420951986,Retail,Startup,Basic,Jaipur,Rajasthan,India,2025-06-07,Active,43
+CUS_0185,Trinity Innovations Pvt Ltd,Chatresh Dash,sanghagaurangi@example.com,+918743496251,SaaS,Startup,Free,Chandigarh,Chandigarh,India,2025-10-12,Active,88
+CUS_0186,Bharat Industries Pvt Ltd,Mahika Singh,atwalpranav@example.org,07652145594,IT Services,Medium,Free,Jaipur,Rajasthan,India,2026-11-20,Active,93
+CUS_0187,Vertex Systems Pvt Ltd,Yash Sankar,lbhatia@example.org,02891026897,E-commerce,Enterprise,Free,Chandigarh,Chandigarh,India,2025-03-08,Active,40
+CUS_0188,Bharat Innovations Pvt Ltd,Krishna Bath,anjali49@example.net,03570834253,Manufacturing,Medium,Enterprise,Kochi,Kerala,India,2025-12-14,Active,82
+CUS_0189,Indus Systems Pvt Ltd,Suhani Bassi,agastya13@example.net,+913651297687,Manufacturing,Small,Pro,Coimbatore,Tamil Nadu,India,2026-04-01,Inactive,3
+CUS_0190,BluePeak Innovations Pvt Ltd,Omaja Parikh,owen61@example.net,04436912058,IT Services,Startup,Enterprise,Chandigarh,Chandigarh,India,2025-05-02,Inactive,34
+CUS_0191,Krishna Industries Pvt Ltd,Anirudh Sheth,vwagle@example.net,1030841022,SaaS,Small,Free,Bengaluru,Karnataka,India,2025-11-08,Active,65
+CUS_0192,Trinity Analytics Pvt Ltd,Eesha Zacharia,ekantika63@example.net,08597873511,Retail,Enterprise,Free,Coimbatore,Tamil Nadu,India,2025-08-09,Active,58
+CUS_0193,Trinity Analytics Pvt Ltd,Tripti Choudhary,qarin47@example.com,+916444291537,IT Services,Medium,Pro,Mumbai,Maharashtra,India,2025-01-18,Active,90
+CUS_0194,BluePeak Labs Pvt Ltd,Vansha Bhagat,wrideshrajagopal@example.org,+913487984191,FinTech,Medium,Basic,Chandigarh,Chandigarh,India,2026-08-05,Inactive,60
+CUS_0195,Veda Solutions Pvt Ltd,Faraj Sabharwal,timothyvenkataraman@example.org,00051647932,EdTech,Enterprise,Pro,Surat,Gujarat,India,2025-04-19,Inactive,76
+CUS_0196,Urban Solutions Pvt Ltd,Chaitanya Apte,samaksh08@example.org,9416261101,FinTech,Small,Free,Nagpur,Maharashtra,India,2025-01-24,Active,64
+CUS_0197,Prime Industries Pvt Ltd,Aarini Ravel,gaurav76@example.org,+915170804809,Retail,Medium,Pro,Bhubaneswar,Odisha,India,2026-07-30,Churned,82
+CUS_0198,Trinity Industries Pvt Ltd,Balendra Gandhi,sramakrishnan@example.org,1010209873,D2C,Startup,Enterprise,Chandigarh,Chandigarh,India,2026-07-01,Inactive,32
+CUS_0199,Pragati Systems Pvt Ltd,Sai Nagarajan,jaindhruv@example.com,0301481540,EdTech,Enterprise,Basic,Bengaluru,Karnataka,India,2026-09-02,Churned,74
+CUS_0200,Shree Technologies Pvt Ltd,Henry Palan,anandvyanjana@example.net,+912060723974,SaaS,Small,Enterprise,Ahmedabad,Gujarat,India,2025-09-21,Active,21
+CUS_0201,Prime Logistics Pvt Ltd,Panini Sekhon,pkuruvilla@example.org,+917342293653,FinTech,Medium,Pro,Hyderabad,Telangana,India,2025-08-12,Churned,73
+CUS_0202,Pragati Technologies Pvt Ltd,Viraj Radhakrishnan,balhaarrastogi@example.com,+919903434239,D2C,Medium,Pro,Bengaluru,Karnataka,India,2025-01-07,Active,48
+CUS_0203,Zenith Industries Pvt Ltd,Hritik Patla,aboase@example.net,4582821594,EdTech,Enterprise,Enterprise,Kolkata,West Bengal,India,2026-10-05,Inactive,81
+CUS_0204,Urban Analytics Pvt Ltd,Chakradev Nigam,tanvivarghese@example.com,6858020594,Manufacturing,Startup,Pro,Bengaluru,Karnataka,India,2025-02-24,Churned,85
+CUS_0205,Pragati Services Pvt Ltd,Ekantika Bal,basukrisha@example.com,01703768329,FinTech,Medium,Pro,Kolkata,West Bengal,India,2024-12-07,Active,94
+CUS_0206,Urban Innovations Pvt Ltd,Fiyaz Venkatesh,upkaar79@example.net,+911783726118,Healthcare,Medium,Enterprise,Pune,Maharashtra,India,2025-12-24,Active,80
+CUS_0207,Sankalp Services Pvt Ltd,Nirja Barman,sarrafaahana@example.net,+911014077574,Retail,Enterprise,Basic,Nagpur,Maharashtra,India,2025-11-20,Active,16
+CUS_0208,Zenith Analytics Pvt Ltd,Xiti Mohanty,mannekapad@example.com,7166263666,Healthcare,Enterprise,Free,Noida,Uttar Pradesh,India,2025-11-24,Active,70
+CUS_0209,Veda Solutions Pvt Ltd,Shivansh Shenoy,qabil25@example.org,+911068857255,Manufacturing,Small,Pro,Jaipur,Rajasthan,India,2026-05-15,Churned,13
+CUS_0210,Astra Analytics Pvt Ltd,Yuvraj Sani,gauriluthra@example.net,+910584897397,SaaS,Startup,Enterprise,Mumbai,Maharashtra,India,2026-09-30,Active,67
+CUS_0211,Nexora Labs Pvt Ltd,Omisha Mangat,natarajananthony@example.com,00637786224,IT Services,Enterprise,Basic,Lucknow,Uttar Pradesh,India,2026-01-31,Active,93
+CUS_0212,Mahadev Logistics Pvt Ltd,Faris Thakkar,manenimrat@example.net,3680039988,E-commerce,Medium,Free,Noida,Uttar Pradesh,India,2025-12-21,Active,13
+CUS_0213,Trinity Labs Pvt Ltd,Widisha Bumb,palanlajita@example.org,01023416868,Logistics,Medium,Free,Indore,Madhya Pradesh,India,2026-07-27,Active,92
+CUS_0214,Pragati Labs Pvt Ltd,Zaid Khurana,ubika24@example.org,+918957440804,Manufacturing,Medium,Free,Kochi,Kerala,India,2026-11-25,Active,27
+CUS_0215,Sankalp Logistics Pvt Ltd,Adweta Karan,nwagle@example.net,2349788239,Logistics,Small,Enterprise,Jaipur,Rajasthan,India,2025-12-12,Active,20
+CUS_0216,Sankalp Technologies Pvt Ltd,Yashodhara Balay,girindra19@example.com,9748450409,EdTech,Medium,Enterprise,Jaipur,Rajasthan,India,2025-08-22,Active,10
+CUS_0217,Krishna Logistics Pvt Ltd,Owen Gaba,vanya11@example.com,3926001356,Retail,Enterprise,Free,Chennai,Tamil Nadu,India,2025-02-15,Active,10
+CUS_0218,BluePeak Labs Pvt Ltd,Farhan Srinivasan,amol12@example.com,6542245551,E-commerce,Small,Free,Mysuru,Karnataka,India,2025-09-06,Active,91
+CUS_0219,Sankalp Systems Pvt Ltd,Urvi More,virajandra@example.net,+917906677353,IT Services,Enterprise,Enterprise,Coimbatore,Tamil Nadu,India,2026-06-05,Active,34
+CUS_0220,Nova Analytics Pvt Ltd,Rachana Wagle,nmanne@example.net,00888506471,Manufacturing,Enterprise,Free,Bhubaneswar,Odisha,India,2025-05-26,Churned,70
+CUS_0221,TechNova Logistics Pvt Ltd,Chatresh Kohli,krishnanvaishnavi@example.net,8223279934,E-commerce,Startup,Pro,Chennai,Tamil Nadu,India,2026-02-15,Inactive,64
+CUS_0222,Shree Services Pvt Ltd,Thomas Bhatti,soodekansh@example.org,04797344965,FinTech,Medium,Pro,Indore,Madhya Pradesh,India,2025-02-02,Active,78
+CUS_0223,BluePeak Enterprises Pvt Ltd,Widisha Palan,gadearin@example.com,4600626662,SaaS,Startup,Pro,Nagpur,Maharashtra,India,2026-06-17,Inactive,76
+CUS_0224,Astra Logistics Pvt Ltd,Chaitaly Konda,jyotichahal@example.com,+916135162416,Manufacturing,Medium,Pro,Bhubaneswar,Odisha,India,2026-02-15,Active,35
+CUS_0225,Veda Industries Pvt Ltd,Neelima Sen,chakradevbala@example.net,9597928670,Healthcare,Small,Pro,Kolkata,West Bengal,India,2026-02-06,Active,2
+CUS_0226,Pragati Analytics Pvt Ltd,Kevin Butala,koshylipika@example.com,2999658609,FinTech,Startup,Enterprise,Indore,Madhya Pradesh,India,2025-02-10,Active,67
+CUS_0227,Zenith Solutions Pvt Ltd,Adweta Saraf,triya90@example.org,+911271137341,E-commerce,Small,Basic,Jaipur,Rajasthan,India,2025-12-23,Active,31
+CUS_0228,Astra Analytics Pvt Ltd,Udyati Shanker,mishraandrew@example.com,+910411412603,Healthcare,Small,Basic,Ahmedabad,Gujarat,India,2026-09-09,Churned,11
+CUS_0229,BluePeak Innovations Pvt Ltd,Urmi Sura,isaiahsrinivasan@example.net,+911006218087,FinTech,Enterprise,Enterprise,Ahmedabad,Gujarat,India,2025-03-13,Inactive,85
+CUS_0230,Sankalp Technologies Pvt Ltd,Aadhya Doctor,zachariahanya@example.net,8916679831,Healthcare,Small,Enterprise,Coimbatore,Tamil Nadu,India,2025-12-24,Active,84
+CUS_0231,Nexora Solutions Pvt Ltd,Pooja Sagar,agategarima@example.com,3096635559,Retail,Medium,Enterprise,Kochi,Kerala,India,2026-05-19,Active,60
+CUS_0232,Urban Analytics Pvt Ltd,Alka Kurian,chauhansanya@example.com,+917324906608,IT Services,Small,Pro,Delhi,Delhi,India,2026-01-07,Churned,35
+CUS_0233,Prime Analytics Pvt Ltd,Vedhika Bhagat,yadavpraneel@example.com,08297405505,Manufacturing,Small,Pro,Indore,Madhya Pradesh,India,2026-04-15,Active,1
+CUS_0234,Nexora Enterprises Pvt Ltd,Adweta Pingle,gaurikasur@example.org,0930942319,FinTech,Startup,Enterprise,Lucknow,Uttar Pradesh,India,2026-08-31,Active,73
+CUS_0235,Nova Systems Pvt Ltd,Aachal Chana,leenadutta@example.net,0945720022,SaaS,Enterprise,Pro,Surat,Gujarat,India,2025-12-14,Active,44
+CUS_0236,Mahadev Solutions Pvt Ltd,Gagan Bahl,omalhotra@example.net,4630974856,Healthcare,Medium,Free,Hyderabad,Telangana,India,2025-08-01,Active,66
+CUS_0237,BluePeak Logistics Pvt Ltd,Nirja Naik,wgoda@example.org,1607574278,Healthcare,Startup,Basic,Bengaluru,Karnataka,India,2025-09-30,Active,91
+CUS_0238,Veda Systems Pvt Ltd,Idika Gopal,kavya82@example.com,+910049146879,IT Services,Startup,Basic,Noida,Uttar Pradesh,India,2025-03-22,Active,61
+CUS_0239,Mahadev Enterprises Pvt Ltd,Harita Sandhu,vincentbajwa@example.com,00495165743,Logistics,Small,Basic,Bengaluru,Karnataka,India,2025-07-28,Churned,75
+CUS_0240,Nexora Logistics Pvt Ltd,Jeevika Keer,zarna25@example.net,+914147959466,Retail,Small,Pro,Kochi,Kerala,India,2025-11-29,Active,28
+CUS_0241,TechNova Analytics Pvt Ltd,Abdul Kari,nchaudhry@example.net,02274927904,EdTech,Enterprise,Enterprise,Mumbai,Maharashtra,India,2025-12-04,Churned,34
+CUS_0242,Pragati Enterprises Pvt Ltd,Fariq Puri,doctorishani@example.com,09452402879,Healthcare,Medium,Free,Coimbatore,Tamil Nadu,India,2025-06-05,Active,69
+CUS_0243,TechNova Solutions Pvt Ltd,Falan Mitra,arin99@example.net,7111430800,Logistics,Medium,Free,Chennai,Tamil Nadu,India,2026-04-30,Active,90
+CUS_0244,Veda Analytics Pvt Ltd,Gauri Bawa,fkarpe@example.com,2376561031,FinTech,Enterprise,Pro,Ahmedabad,Gujarat,India,2025-02-14,Active,82
+CUS_0245,Zenith Analytics Pvt Ltd,Adweta Banik,xcontractor@example.net,08321917580,FinTech,Small,Free,Kolkata,West Bengal,India,2026-02-01,Inactive,82
+CUS_0246,Aarav Systems Pvt Ltd,Aadi Gala,finnmannan@example.net,09007040474,EdTech,Startup,Pro,Ahmedabad,Gujarat,India,2025-04-09,Active,36
+CUS_0247,TechNova Labs Pvt Ltd,Krish Kapur,edhillon@example.com,8567664415,EdTech,Startup,Enterprise,Mumbai,Maharashtra,India,2025-01-05,Active,66
+CUS_0248,Aarav Systems Pvt Ltd,Sudiksha Ram,surquincy@example.net,+914240105010,SaaS,Medium,Basic,Chandigarh,Chandigarh,India,2025-01-23,Active,80
+CUS_0249,Shree Analytics Pvt Ltd,Warhi Desai,fswaminathan@example.com,07599504509,IT Services,Medium,Pro,Delhi,Delhi,India,2025-12-03,Active,54
+CUS_0250,Shree Enterprises Pvt Ltd,Eshana Saran,yastiprashad@example.net,5398720498,IT Services,Small,Enterprise,Hyderabad,Telangana,India,2025-06-09,Active,36
+CUS_0251,Aarav Enterprises Pvt Ltd,Barkha Ganesan,sahninimrat@example.com,+916928681922,Manufacturing,Small,Pro,Indore,Madhya Pradesh,India,2025-10-09,Inactive,95
+CUS_0252,Prime Solutions Pvt Ltd,Jackson Yohannan,mtalwar@example.com,04670785750,SaaS,Startup,Pro,Gurugram,Haryana,India,2025-01-21,Churned,32
+CUS_0253,Zenith Analytics Pvt Ltd,Udarsh Gulati,karansubramaniam@example.net,5628518118,Logistics,Enterprise,Enterprise,Mysuru,Karnataka,India,2026-10-27,Active,67
+CUS_0254,Urban Innovations Pvt Ltd,Odika Batra,yatanbasak@example.org,4907960432,Manufacturing,Small,Basic,Gurugram,Haryana,India,2026-08-01,Active,55
+CUS_0255,Veda Industries Pvt Ltd,Ayush Chada,reva69@example.org,01700364323,SaaS,Medium,Enterprise,Ahmedabad,Gujarat,India,2025-02-26,Active,56
+CUS_0256,Vertex Solutions Pvt Ltd,Lakshmi Seth,owen53@example.net,0303347435,FinTech,Startup,Free,Pune,Maharashtra,India,2025-01-10,Active,8
+CUS_0257,Veda Services Pvt Ltd,Oeshi Sarin,thakerjeet@example.com,9109573661,Retail,Enterprise,Free,Pune,Maharashtra,India,2025-12-15,Active,48
+CUS_0258,Bharat Innovations Pvt Ltd,Ekavir Maharaj,nathaniel47@example.com,+915911142403,Retail,Startup,Basic,Noida,Uttar Pradesh,India,2026-02-05,Active,59
+CUS_0259,BluePeak Solutions Pvt Ltd,Harita Parsa,abhimanyukrishnan@example.com,+917209931932,D2C,Enterprise,Enterprise,Kochi,Kerala,India,2026-05-24,Active,60
+CUS_0260,Indus Systems Pvt Ltd,Geetika Pradhan,tamanna00@example.org,+910083740392,FinTech,Enterprise,Enterprise,Ahmedabad,Gujarat,India,2025-11-10,Churned,56
+CUS_0261,Pragati Services Pvt Ltd,Pahal Vora,henrysamra@example.com,01319029244,SaaS,Enterprise,Enterprise,Ahmedabad,Gujarat,India,2025-10-30,Active,94
+CUS_0262,Nova Systems Pvt Ltd,Nathan Tandon,vedikaranganathan@example.net,06432007191,Manufacturing,Medium,Enterprise,Delhi,Delhi,India,2026-10-06,Active,88
+CUS_0263,Astra Services Pvt Ltd,Oeshi Bera,bhandarianirudh@example.net,9393888843,IT Services,Small,Free,Mumbai,Maharashtra,India,2026-06-25,Churned,40
+CUS_0264,Veda Industries Pvt Ltd,Girindra Sandhu,frederick87@example.org,09319881780,EdTech,Startup,Pro,Delhi,Delhi,India,2026-09-06,Active,57
+CUS_0265,Trinity Services Pvt Ltd,Wazir Dave,mmisra@example.com,+918686077560,Logistics,Small,Free,Indore,Madhya Pradesh,India,2025-09-05,Active,37
+CUS_0266,Vertex Services Pvt Ltd,Upkaar Narula,devanshsinha@example.com,+914090294245,SaaS,Enterprise,Pro,Kolkata,West Bengal,India,2026-10-29,Active,39
+CUS_0267,Sankalp Logistics Pvt Ltd,Baljiwan Hayer,jairaj82@example.net,9441343017,D2C,Enterprise,Enterprise,Pune,Maharashtra,India,2025-05-14,Active,50
+CUS_0268,Nexora Labs Pvt Ltd,Chavvi Korpal,iryabehl@example.com,+915145388333,Healthcare,Medium,Free,Kolkata,West Bengal,India,2026-10-13,Active,27
+CUS_0269,Sankalp Systems Pvt Ltd,Keya Lad,ppandey@example.net,06728005946,SaaS,Startup,Pro,Bhubaneswar,Odisha,India,2026-08-29,Active,22
+CUS_0270,Krishna Industries Pvt Ltd,Anamika Aggarwal,ggandhi@example.net,04156797934,IT Services,Small,Free,Mumbai,Maharashtra,India,2026-05-14,Active,34
+CUS_0271,Prime Innovations Pvt Ltd,Sudiksha Khare,kapoornicholas@example.org,3595362076,FinTech,Medium,Enterprise,Gurugram,Haryana,India,2025-08-11,Active,1
+CUS_0272,Nova Systems Pvt Ltd,Azad Wali,falanjha@example.org,00817434408,Retail,Medium,Enterprise,Gurugram,Haryana,India,2026-09-09,Active,32
+CUS_0273,Sankalp Logistics Pvt Ltd,Meera Pall,chadjeevika@example.net,8966782899,Manufacturing,Small,Enterprise,Ahmedabad,Gujarat,India,2026-06-27,Inactive,55
+CUS_0274,Mahadev Analytics Pvt Ltd,Bachittar Edwin,bajwaekaraj@example.net,00166105251,D2C,Startup,Enterprise,Jaipur,Rajasthan,India,2025-03-22,Active,81
+CUS_0275,Krishna Labs Pvt Ltd,Sarthak Patel,bhaktaarjun@example.org,+918768455063,SaaS,Enterprise,Pro,Lucknow,Uttar Pradesh,India,2026-09-08,Active,10
+CUS_0276,TechNova Services Pvt Ltd,Widisha Handa,simon12@example.net,+919814595459,D2C,Startup,Free,Mumbai,Maharashtra,India,2025-02-14,Active,37
+CUS_0277,Pragati Analytics Pvt Ltd,Max Lanka,umang35@example.com,07412219731,Retail,Medium,Enterprise,Pune,Maharashtra,India,2025-08-15,Active,11
+CUS_0278,BluePeak Enterprises Pvt Ltd,Wakeeta Mahal,godaamol@example.net,0046847081,EdTech,Small,Pro,Pune,Maharashtra,India,2025-03-03,Active,8
+CUS_0279,Urban Labs Pvt Ltd,Chanakya Char,takmohini@example.net,9131238739,IT Services,Startup,Free,Nagpur,Maharashtra,India,2025-06-10,Churned,72
+CUS_0280,Krishna Analytics Pvt Ltd,Janani Natarajan,jkaran@example.net,9339611564,Logistics,Enterprise,Enterprise,Nagpur,Maharashtra,India,2026-02-13,Active,47
+CUS_0281,Vertex Systems Pvt Ltd,Udyati Bava,ethanapte@example.net,+918920132558,Manufacturing,Small,Free,Delhi,Delhi,India,2025-04-24,Churned,84
+CUS_0282,Aarav Solutions Pvt Ltd,Jagvi Saran,benjaminrai@example.com,3334247456,IT Services,Startup,Enterprise,Surat,Gujarat,India,2026-11-25,Active,36
+CUS_0283,Veda Innovations Pvt Ltd,Falan Kanda,paninisampath@example.com,+915466605782,FinTech,Enterprise,Free,Mysuru,Karnataka,India,2025-01-23,Active,13
+CUS_0284,Aarav Industries Pvt Ltd,Oeshi Bora,varmamax@example.org,07369794375,Retail,Enterprise,Enterprise,Nagpur,Maharashtra,India,2026-09-22,Active,86
+CUS_0285,Nova Innovations Pvt Ltd,Sara Karnik,samarth38@example.org,04428805568,IT Services,Medium,Enterprise,Chennai,Tamil Nadu,India,2026-04-19,Inactive,26
+CUS_0286,Veda Solutions Pvt Ltd,Hardik Gill,adityabalan@example.org,04465013480,Retail,Startup,Free,Jaipur,Rajasthan,India,2025-11-15,Active,17
+CUS_0287,BluePeak Solutions Pvt Ltd,Elijah Sant,sanya39@example.net,+919798533410,SaaS,Enterprise,Enterprise,Surat,Gujarat,India,2025-10-08,Active,96
+CUS_0288,Krishna Industries Pvt Ltd,Omya Bawa,salviayush@example.net,+910634121402,Logistics,Small,Basic,Bhubaneswar,Odisha,India,2025-03-29,Inactive,64
+CUS_0289,TechNova Technologies Pvt Ltd,Watika Kari,peridhruv@example.org,+918263370947,Healthcare,Medium,Basic,Delhi,Delhi,India,2026-04-17,Active,34
+CUS_0290,Veda Analytics Pvt Ltd,Idika Sidhu,vritti74@example.com,01533641712,D2C,Enterprise,Free,Kochi,Kerala,India,2025-04-11,Active,36
+CUS_0291,Mahadev Industries Pvt Ltd,Ekantika Shukla,shivansh68@example.com,3450418303,Retail,Enterprise,Enterprise,Chandigarh,Chandigarh,India,2026-03-09,Churned,70
+CUS_0292,Zenith Systems Pvt Ltd,Max Talwar,farasvarma@example.net,07129899260,E-commerce,Medium,Enterprise,Chandigarh,Chandigarh,India,2024-12-30,Active,74
+CUS_0293,BluePeak Solutions Pvt Ltd,Dominic Bhattacharyya,maanasdalia@example.net,1846868266,E-commerce,Enterprise,Basic,Ahmedabad,Gujarat,India,2025-01-29,Active,78
+CUS_0294,Sankalp Labs Pvt Ltd,Chandresh Mittal,siyadada@example.net,03384713517,EdTech,Startup,Basic,Jaipur,Rajasthan,India,2026-10-03,Inactive,84
+CUS_0295,Indus Analytics Pvt Ltd,Jhalak Kadakia,hemanginisani@example.net,9982698401,FinTech,Small,Basic,Pune,Maharashtra,India,2026-01-24,Active,11
+CUS_0296,Urban Systems Pvt Ltd,Bhavika Samra,priya14@example.org,9546820911,FinTech,Small,Free,Nagpur,Maharashtra,India,2025-04-13,Inactive,18
+CUS_0297,TechNova Technologies Pvt Ltd,Vaishnavi Mistry,tara19@example.com,00436160546,Healthcare,Medium,Free,Nagpur,Maharashtra,India,2026-01-17,Active,55
+CUS_0298,Pragati Enterprises Pvt Ltd,Aarush Om,yadavidash@example.org,+916811024880,FinTech,Medium,Basic,Mumbai,Maharashtra,India,2025-08-22,Active,82
+CUS_0299,Krishna Analytics Pvt Ltd,Chandresh De,suribishakha@example.org,+917343434960,SaaS,Enterprise,Free,Bengaluru,Karnataka,India,2025-11-02,Inactive,46
+CUS_0300,Vertex Industries Pvt Ltd,Anita Johal,ekantika98@example.com,9463907033,D2C,Enterprise,Basic,Delhi,Delhi,India,2026-06-15,Active,64
+CUS_0301,Prime Technologies Pvt Ltd,Rudra Gola,forumvirk@example.net,03234241353,Healthcare,Medium,Enterprise,Jaipur,Rajasthan,India,2026-08-31,Active,39
+CUS_0302,Bharat Innovations Pvt Ltd,Arya Kari,nbhatnagar@example.com,4650218379,Manufacturing,Medium,Free,Gurugram,Haryana,India,2026-11-09,Active,97
+CUS_0303,Veda Labs Pvt Ltd,Noah Sharma,inaya67@example.org,+911027162216,SaaS,Startup,Pro,Delhi,Delhi,India,2025-03-31,Churned,29
+CUS_0304,Trinity Analytics Pvt Ltd,Urvi Padmanabhan,vivaan98@example.org,+919218409864,Logistics,Enterprise,Pro,Mysuru,Karnataka,India,2025-10-26,Active,13
+CUS_0305,Zenith Analytics Pvt Ltd,Madhav Raval,watikapall@example.com,7651620936,SaaS,Small,Free,Chennai,Tamil Nadu,India,2026-06-18,Active,42
+CUS_0306,Trinity Labs Pvt Ltd,Krish Viswanathan,saumya40@example.com,06841060443,IT Services,Small,Basic,Bengaluru,Karnataka,India,2025-12-28,Active,7
+CUS_0307,TechNova Industries Pvt Ltd,Januja Srivastava,maxbhargava@example.net,05182490387,Manufacturing,Small,Basic,Delhi,Delhi,India,2024-11-26,Active,54
+CUS_0308,Astra Services Pvt Ltd,Avi Deo,amara46@example.net,04327458003,Retail,Small,Enterprise,Mumbai,Maharashtra,India,2025-06-26,Active,24
+CUS_0309,Sankalp Solutions Pvt Ltd,Shivansh Bhandari,janakisen@example.org,06125188268,EdTech,Enterprise,Enterprise,Mysuru,Karnataka,India,2026-03-30,Active,100
+CUS_0310,Bharat Industries Pvt Ltd,David Batra,devancharita@example.com,+918031780667,FinTech,Enterprise,Pro,Chandigarh,Chandigarh,India,2025-08-08,Inactive,13
+CUS_0311,Shree Logistics Pvt Ltd,Henry Sidhu,orinderdeo@example.org,5697351606,FinTech,Medium,Basic,Bengaluru,Karnataka,India,2025-11-19,Active,1
+CUS_0312,Pragati Innovations Pvt Ltd,Ikshita Keer,turvirajagopalan@example.org,03120607256,E-commerce,Medium,Enterprise,Chennai,Tamil Nadu,India,2026-08-30,Active,88
+CUS_0313,Vertex Logistics Pvt Ltd,Jairaj Sampath,bajajsamesh@example.org,6618841571,Logistics,Startup,Enterprise,Pune,Maharashtra,India,2026-06-09,Active,45
+CUS_0314,Aarav Services Pvt Ltd,Mitali Shah,hamsini28@example.com,+914311084102,Manufacturing,Small,Pro,Mysuru,Karnataka,India,2026-09-19,Active,17
+CUS_0315,Trinity Solutions Pvt Ltd,Kabir Viswanathan,imarankhare@example.org,02645884035,Logistics,Small,Enterprise,Noida,Uttar Pradesh,India,2026-07-23,Active,4
+CUS_0316,Shree Services Pvt Ltd,Zaitra Padmanabhan,kmani@example.org,+914487899594,Logistics,Enterprise,Free,Indore,Madhya Pradesh,India,2025-12-23,Active,17
+CUS_0317,Indus Solutions Pvt Ltd,Jagvi Mann,aupadhyay@example.org,+914573722252,Healthcare,Enterprise,Basic,Ahmedabad,Gujarat,India,2026-09-15,Churned,75
+CUS_0318,Zenith Labs Pvt Ltd,Jack Dyal,nkhosla@example.net,+915093788486,IT Services,Small,Free,Jaipur,Rajasthan,India,2025-08-15,Active,53
+CUS_0319,Vertex Industries Pvt Ltd,Nachiket Chana,omajakrish@example.org,00672317028,SaaS,Enterprise,Enterprise,Nagpur,Maharashtra,India,2025-06-07,Active,30
+CUS_0320,Prime Solutions Pvt Ltd,Panini Bhasin,vorajagdish@example.com,6588603351,IT Services,Small,Basic,Chandigarh,Chandigarh,India,2025-04-20,Active,97
+CUS_0321,Urban Industries Pvt Ltd,Edhitha Lad,sudikshanarasimhan@example.com,03949061068,Healthcare,Small,Enterprise,Pune,Maharashtra,India,2026-10-07,Active,43
+CUS_0322,Veda Innovations Pvt Ltd,Arin Kala,charita27@example.net,03087268704,Manufacturing,Small,Free,Hyderabad,Telangana,India,2026-04-15,Churned,33
+CUS_0323,Aarav Analytics Pvt Ltd,Anvi Jani,madhavi19@example.net,06799395508,Retail,Small,Free,Ahmedabad,Gujarat,India,2026-02-17,Active,81
+CUS_0324,Krishna Solutions Pvt Ltd,Ubika Kari,badalanmol@example.com,0046539246,Logistics,Startup,Enterprise,Nagpur,Maharashtra,India,2025-07-03,Active,21
+CUS_0325,TechNova Innovations Pvt Ltd,Brinda Om,bgade@example.net,5281446669,IT Services,Startup,Enterprise,Kochi,Kerala,India,2025-06-26,Inactive,56
+CUS_0326,Prime Solutions Pvt Ltd,Devika Chanda,nicholasnanda@example.net,06040427092,D2C,Medium,Enterprise,Nagpur,Maharashtra,India,2026-03-12,Active,8
+CUS_0327,Indus Labs Pvt Ltd,Samar Pillay,ishitakadakia@example.org,+918570619767,EdTech,Enterprise,Free,Surat,Gujarat,India,2026-04-02,Active,46
+CUS_0328,Mahadev Innovations Pvt Ltd,Chakrika Misra,advaygaba@example.com,03334987876,FinTech,Startup,Enterprise,Delhi,Delhi,India,2026-06-06,Active,22
+CUS_0329,Sankalp Industries Pvt Ltd,Kashvi Dasgupta,gaurangthaker@example.net,+919095694583,Logistics,Enterprise,Enterprise,Hyderabad,Telangana,India,2025-10-09,Active,92
+CUS_0330,Trinity Systems Pvt Ltd,Yashodhara Hayer,khuranajeevika@example.org,9072898933,IT Services,Medium,Basic,Delhi,Delhi,India,2026-02-14,Inactive,66
+CUS_0331,Zenith Services Pvt Ltd,Guneet Chahal,bajajnetra@example.org,00369497103,SaaS,Enterprise,Enterprise,Gurugram,Haryana,India,2026-07-26,Active,8
+CUS_0332,Pragati Technologies Pvt Ltd,Arin Desai,upadhritivarma@example.com,2497656096,EdTech,Medium,Free,Chennai,Tamil Nadu,India,2024-12-04,Active,7
+CUS_0333,Zenith Labs Pvt Ltd,Jalsa Sani,miteshraj@example.org,3004030256,EdTech,Medium,Pro,Gurugram,Haryana,India,2025-08-21,Active,70
+CUS_0334,Pragati Systems Pvt Ltd,Jai Prasad,chandran31@example.net,06875661583,Healthcare,Medium,Pro,Lucknow,Uttar Pradesh,India,2025-06-20,Active,61
+CUS_0335,TechNova Industries Pvt Ltd,Chanakya Gandhi,gkaur@example.org,03607527741,IT Services,Small,Pro,Chennai,Tamil Nadu,India,2025-07-29,Active,98
+CUS_0336,Shree Solutions Pvt Ltd,Ethan Deshpande,atigaba@example.com,+914451791036,FinTech,Small,Enterprise,Coimbatore,Tamil Nadu,India,2026-09-11,Active,12
+CUS_0337,Indus Enterprises Pvt Ltd,Laksh Shroff,logan25@example.com,03409614010,EdTech,Enterprise,Enterprise,Indore,Madhya Pradesh,India,2026-01-02,Active,11
+CUS_0338,Veda Innovations Pvt Ltd,Vansha Kalita,chanderjoshua@example.com,+912679207864,EdTech,Medium,Free,Surat,Gujarat,India,2026-05-05,Inactive,88
+CUS_0339,Nexora Solutions Pvt Ltd,Praneel Varghese,tatafinn@example.net,5741184456,FinTech,Small,Basic,Indore,Madhya Pradesh,India,2026-09-22,Active,38
+CUS_0340,Nova Logistics Pvt Ltd,Rachana Kakar,robertsarraf@example.net,2746865957,FinTech,Startup,Basic,Coimbatore,Tamil Nadu,India,2026-10-10,Active,78
+CUS_0341,Prime Innovations Pvt Ltd,Liam Deshpande,oviya90@example.org,+910549559411,D2C,Small,Basic,Hyderabad,Telangana,India,2026-05-17,Active,40
+CUS_0342,Krishna Services Pvt Ltd,Jackson Bhatnagar,damini65@example.net,9176276167,FinTech,Medium,Free,Bhubaneswar,Odisha,India,2025-02-10,Active,14
+CUS_0343,Bharat Services Pvt Ltd,Aadhya Parmar,qabilramesh@example.com,06159939591,IT Services,Enterprise,Enterprise,Kochi,Kerala,India,2026-05-07,Active,48
+CUS_0344,Indus Services Pvt Ltd,Zashil Zacharia,timothy27@example.net,+916005592217,Healthcare,Small,Basic,Bengaluru,Karnataka,India,2026-05-05,Active,67
+CUS_0345,Urban Industries Pvt Ltd,Hemang Chad,solankiwriddhish@example.org,+918446219442,D2C,Startup,Enterprise,Lucknow,Uttar Pradesh,India,2026-04-25,Active,86
+CUS_0346,Astra Analytics Pvt Ltd,Hitesh Sarkar,tanishsant@example.com,1106488382,SaaS,Small,Enterprise,Hyderabad,Telangana,India,2026-05-15,Active,69
+CUS_0347,Pragati Industries Pvt Ltd,Dhruv Sura,wazir26@example.com,6882206545,Healthcare,Startup,Free,Kochi,Kerala,India,2025-01-07,Active,84
+CUS_0348,Krishna Logistics Pvt Ltd,Chandresh Sathe,wrideshtella@example.com,4617861957,Healthcare,Medium,Free,Mumbai,Maharashtra,India,2026-01-22,Active,82
+CUS_0349,BluePeak Logistics Pvt Ltd,Aadi Sinha,kapoortara@example.org,+915043885122,FinTech,Medium,Pro,Chandigarh,Chandigarh,India,2026-02-18,Active,95
+CUS_0350,Krishna Enterprises Pvt Ltd,Krishna Mahajan,evohra@example.com,08255640616,Healthcare,Small,Free,Bengaluru,Karnataka,India,2026-08-09,Churned,1
+CUS_0351,Astra Labs Pvt Ltd,Bhavya Hayre,dakshhanda@example.net,+918842602937,FinTech,Startup,Free,Jaipur,Rajasthan,India,2025-09-09,Inactive,70
+CUS_0352,Prime Systems Pvt Ltd,Bachittar Badami,nimratsarraf@example.net,07220203620,Healthcare,Medium,Enterprise,Kochi,Kerala,India,2025-05-18,Active,91
+CUS_0353,Zenith Industries Pvt Ltd,Jeremiah Kakar,brinda30@example.net,7437471924,D2C,Medium,Enterprise,Lucknow,Uttar Pradesh,India,2026-06-07,Inactive,32
+CUS_0354,Vertex Technologies Pvt Ltd,Pahal Bhattacharyya,vartychameli@example.com,03596070827,EdTech,Small,Pro,Gurugram,Haryana,India,2024-12-14,Active,72
+CUS_0355,Bharat Logistics Pvt Ltd,Reva Tiwari,cprashad@example.org,00047662195,SaaS,Enterprise,Free,Kolkata,West Bengal,India,2025-11-26,Active,9
+CUS_0356,Krishna Analytics Pvt Ltd,Thomas Korpal,braval@example.com,8796719214,EdTech,Small,Free,Bhubaneswar,Odisha,India,2025-07-08,Active,40
+CUS_0357,Shree Labs Pvt Ltd,Balendra Balasubramanian,madankrisha@example.com,+913302543636,FinTech,Small,Free,Bhubaneswar,Odisha,India,2026-11-01,Active,62
+CUS_0358,Pragati Industries Pvt Ltd,Wakeeta Bava,oakhema@example.org,0254455290,Retail,Small,Basic,Kolkata,West Bengal,India,2026-09-01,Active,7
+CUS_0359,BluePeak Analytics Pvt Ltd,Damini Boase,benpallavi@example.com,3682691497,IT Services,Enterprise,Basic,Indore,Madhya Pradesh,India,2025-01-02,Inactive,23
+CUS_0360,Krishna Enterprises Pvt Ltd,Sanaya Dutta,rachitkothari@example.net,8715444285,D2C,Medium,Pro,Indore,Madhya Pradesh,India,2026-08-20,Active,8
+CUS_0361,Krishna Solutions Pvt Ltd,Ekansh Hayer,yadavdayamai@example.net,5564543764,Retail,Startup,Enterprise,Chandigarh,Chandigarh,India,2024-12-11,Active,2
+CUS_0362,TechNova Solutions Pvt Ltd,Hredhaan Saran,aarush52@example.com,2110498700,FinTech,Startup,Basic,Mysuru,Karnataka,India,2026-06-27,Active,11
+CUS_0363,BluePeak Labs Pvt Ltd,Falguni Sankaran,qarin60@example.com,0387310299,Healthcare,Medium,Free,Noida,Uttar Pradesh,India,2026-04-29,Active,25
+CUS_0364,Trinity Services Pvt Ltd,Ria Dar,vrinda45@example.org,3326191510,IT Services,Small,Enterprise,Chennai,Tamil Nadu,India,2026-01-28,Churned,89
+CUS_0365,BluePeak Labs Pvt Ltd,Rachita Bawa,wridesh53@example.net,+910822856769,IT Services,Startup,Basic,Indore,Madhya Pradesh,India,2024-12-13,Active,52
+CUS_0366,Nova Logistics Pvt Ltd,Meera Gill,ochana@example.org,05259549903,Retail,Medium,Pro,Kochi,Kerala,India,2025-03-12,Active,57
+CUS_0367,Veda Logistics Pvt Ltd,Kevin Baria,pbhalla@example.net,+911615817763,EdTech,Enterprise,Enterprise,Surat,Gujarat,India,2025-05-14,Active,79
+CUS_0368,Mahadev Enterprises Pvt Ltd,Champak Nayak,oviya74@example.org,08362866309,FinTech,Small,Enterprise,Mumbai,Maharashtra,India,2025-10-15,Active,56
+CUS_0369,Trinity Labs Pvt Ltd,Rehaan Saxena,kashishkulkarni@example.com,9667671343,EdTech,Startup,Free,Lucknow,Uttar Pradesh,India,2026-08-19,Active,89
+CUS_0370,Astra Services Pvt Ltd,Adya Sachar,baldeepa@example.com,01346992873,E-commerce,Startup,Pro,Chandigarh,Chandigarh,India,2025-04-28,Churned,28
+CUS_0371,Indus Systems Pvt Ltd,Falak Pall,ekaraj77@example.com,+914790990887,Retail,Small,Basic,Coimbatore,Tamil Nadu,India,2025-11-28,Active,15
+CUS_0372,Nova Innovations Pvt Ltd,Anusha Dutt,xalakraman@example.com,00005626183,E-commerce,Startup,Enterprise,Gurugram,Haryana,India,2024-12-01,Churned,74
+CUS_0373,Shree Enterprises Pvt Ltd,Waida Ahluwalia,wadhwaekavir@example.com,03373094770,E-commerce,Startup,Basic,Coimbatore,Tamil Nadu,India,2026-05-24,Inactive,31
+CUS_0374,BluePeak Labs Pvt Ltd,Yash Jhaveri,kamyaverma@example.org,00664039483,Logistics,Enterprise,Pro,Mumbai,Maharashtra,India,2025-05-17,Active,27
+CUS_0375,Sankalp Logistics Pvt Ltd,Yagnesh Sarma,rsolanki@example.com,2251316229,SaaS,Small,Basic,Gurugram,Haryana,India,2026-11-16,Active,72
+CUS_0376,Urban Industries Pvt Ltd,Siya Gala,chasmum80@example.com,+912806336310,Manufacturing,Small,Basic,Ahmedabad,Gujarat,India,2025-04-08,Active,47
+CUS_0377,Vertex Systems Pvt Ltd,Hitesh Shan,warinder03@example.org,07035880658,Manufacturing,Medium,Free,Bengaluru,Karnataka,India,2025-09-24,Churned,20
+CUS_0378,BluePeak Solutions Pvt Ltd,Ojasvi Loke,baradjagrati@example.com,03307426981,E-commerce,Medium,Enterprise,Kolkata,West Bengal,India,2026-07-11,Active,16
+CUS_0379,BluePeak Analytics Pvt Ltd,Gopal Mangat,diptachander@example.com,04764005317,Logistics,Enterprise,Pro,Pune,Maharashtra,India,2026-10-09,Inactive,77
+CUS_0380,Nexora Enterprises Pvt Ltd,Tripti Sandhu,chahalsachi@example.net,09125868075,FinTech,Enterprise,Enterprise,Chennai,Tamil Nadu,India,2025-11-09,Active,15
+CUS_0381,Nexora Labs Pvt Ltd,Jackson Subramanian,shivani40@example.net,2537212184,Manufacturing,Enterprise,Basic,Chandigarh,Chandigarh,India,2025-06-06,Active,52
+CUS_0382,Zenith Logistics Pvt Ltd,Prisha Cherian,qdewan@example.com,00422535453,FinTech,Small,Enterprise,Ahmedabad,Gujarat,India,2026-05-21,Churned,64
+CUS_0383,Veda Services Pvt Ltd,Zinal Varkey,ldugal@example.net,04183293276,D2C,Startup,Pro,Mysuru,Karnataka,India,2025-12-09,Active,62
+CUS_0384,Aarav Analytics Pvt Ltd,Om Varughese,eta26@example.net,+916380226528,Logistics,Medium,Pro,Surat,Gujarat,India,2025-01-22,Active,63
+CUS_0385,Sankalp Logistics Pvt Ltd,Abhiram Rama,mahika91@example.com,+918702144379,Healthcare,Startup,Basic,Kolkata,West Bengal,India,2025-12-04,Active,23
+CUS_0386,Sankalp Solutions Pvt Ltd,Advay Venkatesh,ira61@example.net,+915500588640,IT Services,Small,Basic,Nagpur,Maharashtra,India,2025-10-30,Churned,78
+CUS_0387,Vertex Logistics Pvt Ltd,Simon Comar,oramakrishnan@example.com,09751158942,Manufacturing,Startup,Free,Indore,Madhya Pradesh,India,2025-09-30,Active,73
+CUS_0388,Shree Industries Pvt Ltd,Ojas Ranganathan,aprakash@example.org,+915596008669,Retail,Small,Enterprise,Mysuru,Karnataka,India,2026-04-29,Churned,23
+CUS_0389,Zenith Services Pvt Ltd,Nitara Raju,bajwaarjun@example.net,+911049862410,Logistics,Medium,Pro,Jaipur,Rajasthan,India,2025-03-03,Active,15
+CUS_0390,Mahadev Enterprises Pvt Ltd,Suhani Ramaswamy,janya52@example.org,3585046848,E-commerce,Enterprise,Basic,Bhubaneswar,Odisha,India,2025-05-13,Active,38
+CUS_0391,Veda Enterprises Pvt Ltd,Aachal Aurora,jkhalsa@example.org,+914396987259,SaaS,Medium,Enterprise,Gurugram,Haryana,India,2025-04-23,Active,68
+CUS_0392,Sankalp Technologies Pvt Ltd,Varenya Kothari,logangupta@example.org,04798538860,Logistics,Startup,Enterprise,Jaipur,Rajasthan,India,2024-12-19,Churned,68
+CUS_0393,Urban Services Pvt Ltd,Dalaja Ramakrishnan,wahab66@example.org,+918213761346,SaaS,Enterprise,Enterprise,Kochi,Kerala,India,2026-11-01,Active,20
+CUS_0394,Nova Innovations Pvt Ltd,Balvan Mand,tgrewal@example.com,3973273663,Retail,Medium,Basic,Lucknow,Uttar Pradesh,India,2025-09-30,Active,28
+CUS_0395,Mahadev Analytics Pvt Ltd,Xiti Mohanty,yogijasmit@example.com,02325956084,IT Services,Enterprise,Enterprise,Noida,Uttar Pradesh,India,2025-06-02,Active,27
+CUS_0396,Aarav Enterprises Pvt Ltd,Fariq Jani,valamason@example.com,08134722127,E-commerce,Small,Pro,Kochi,Kerala,India,2026-02-03,Active,95
+CUS_0397,Trinity Labs Pvt Ltd,Anjali Agate,yashviraman@example.org,+912508311755,Logistics,Enterprise,Pro,Chennai,Tamil Nadu,India,2025-01-16,Active,75
+CUS_0398,Urban Enterprises Pvt Ltd,Pranav De,vigvincent@example.org,8890380112,Logistics,Startup,Basic,Pune,Maharashtra,India,2025-01-02,Active,18
+CUS_0399,Urban Innovations Pvt Ltd,Janya Varkey,rsinghal@example.com,03964200114,Healthcare,Small,Basic,Mumbai,Maharashtra,India,2026-08-15,Active,98
+CUS_0400,Pragati Innovations Pvt Ltd,Vivaan Hora,ydubey@example.com,4347480831,D2C,Medium,Enterprise,Chennai,Tamil Nadu,India,2025-03-02,Inactive,88
+CUS_0401,Shree Solutions Pvt Ltd,Bahadurjit De,ranakalpit@example.net,+911656499860,Manufacturing,Small,Basic,Hyderabad,Telangana,India,2025-10-23,Inactive,39
+CUS_0402,Bharat Systems Pvt Ltd,Nakul Dubey,dhillongaurangi@example.com,+916696573175,IT Services,Medium,Basic,Kolkata,West Bengal,India,2025-10-26,Inactive,63
+CUS_0403,Aarav Solutions Pvt Ltd,Ubika Cherian,hparikh@example.org,+916607552247,D2C,Small,Basic,Chennai,Tamil Nadu,India,2025-07-31,Churned,65
+CUS_0404,Indus Logistics Pvt Ltd,Naksh Shetty,ysalvi@example.net,+914890959946,E-commerce,Startup,Enterprise,Bengaluru,Karnataka,India,2025-03-25,Active,3
+CUS_0405,Krishna Solutions Pvt Ltd,Tara Deshpande,henryray@example.net,8321245355,Healthcare,Enterprise,Free,Mumbai,Maharashtra,India,2025-03-04,Active,35
+CUS_0406,Nexora Systems Pvt Ltd,Irya Ramesh,benjaminmaster@example.org,+910432194955,Manufacturing,Medium,Enterprise,Kolkata,West Bengal,India,2025-09-21,Active,36
+CUS_0407,Sankalp Technologies Pvt Ltd,Oni Vala,eraja@example.org,7147148407,SaaS,Medium,Enterprise,Kochi,Kerala,India,2025-06-02,Active,58
+CUS_0408,TechNova Technologies Pvt Ltd,Hemang Karnik,amara57@example.net,+917898021458,IT Services,Medium,Free,Coimbatore,Tamil Nadu,India,2026-05-23,Inactive,63
+CUS_0409,Mahadev Technologies Pvt Ltd,Arjun Palla,ksaraf@example.org,+918225837749,EdTech,Enterprise,Basic,Noida,Uttar Pradesh,India,2026-06-14,Active,38
+CUS_0410,Zenith Analytics Pvt Ltd,Ekaja Bandi,jgrewal@example.org,1118355626,Retail,Startup,Free,Bengaluru,Karnataka,India,2025-04-27,Inactive,39
+CUS_0411,Krishna Labs Pvt Ltd,Sanya Padmanabhan,nsarna@example.org,+914033339771,E-commerce,Enterprise,Enterprise,Surat,Gujarat,India,2026-07-12,Active,48
+CUS_0412,Zenith Enterprises Pvt Ltd,Aadhya Karan,ikshitagill@example.net,1895595617,D2C,Startup,Enterprise,Lucknow,Uttar Pradesh,India,2025-07-01,Inactive,26
+CUS_0413,Nova Technologies Pvt Ltd,Manan Mital,radhikashan@example.net,6898478683,E-commerce,Enterprise,Free,Gurugram,Haryana,India,2026-02-22,Active,29
+CUS_0414,Nova Analytics Pvt Ltd,Isaiah Srivastava,kalpit27@example.net,09595839618,Retail,Small,Pro,Pune,Maharashtra,India,2025-02-19,Inactive,78
+CUS_0415,Bharat Systems Pvt Ltd,Gavin Sur,gunbir96@example.net,+910850892566,EdTech,Small,Enterprise,Surat,Gujarat,India,2026-04-12,Active,93
+CUS_0416,Trinity Technologies Pvt Ltd,Rachana Bhakta,qdewan@example.org,07944413631,Manufacturing,Startup,Pro,Pune,Maharashtra,India,2025-01-18,Active,41
+CUS_0417,BluePeak Logistics Pvt Ltd,Rishi Sunder,zaid79@example.com,+913849446470,Manufacturing,Startup,Enterprise,Kochi,Kerala,India,2025-10-16,Active,41
+CUS_0418,Nexora Enterprises Pvt Ltd,Michael Prakash,ozajatin@example.net,01878131444,EdTech,Medium,Pro,Kochi,Kerala,India,2026-02-25,Active,28
+CUS_0419,Mahadev Solutions Pvt Ltd,Anvi Arya,ekavir91@example.org,5566019158,E-commerce,Startup,Pro,Kochi,Kerala,India,2026-05-21,Active,34
+CUS_0420,Zenith Technologies Pvt Ltd,Benjamin Swamy,ganeshnetra@example.org,09950341324,FinTech,Medium,Free,Chennai,Tamil Nadu,India,2025-05-08,Active,51
+CUS_0421,Astra Innovations Pvt Ltd,Ganga Contractor,vnair@example.org,7667300494,SaaS,Startup,Basic,Pune,Maharashtra,India,2026-03-02,Active,7
+CUS_0422,Nexora Solutions Pvt Ltd,Aarnav Nayar,garglibni@example.net,7684427947,Healthcare,Enterprise,Pro,Kolkata,West Bengal,India,2026-06-08,Active,42
+CUS_0423,Mahadev Systems Pvt Ltd,Abeer Yadav,balveer22@example.com,07356092697,EdTech,Startup,Free,Noida,Uttar Pradesh,India,2024-11-27,Active,81
+CUS_0424,Trinity Labs Pvt Ltd,George Krishnan,jnair@example.org,08301916191,D2C,Small,Free,Mumbai,Maharashtra,India,2025-12-14,Active,55
+CUS_0425,Urban Labs Pvt Ltd,Azaan Khurana,rgoyal@example.org,7925754152,IT Services,Small,Pro,Kolkata,West Bengal,India,2026-10-01,Active,22
+CUS_0426,Pragati Logistics Pvt Ltd,Nisha Garde,rkapoor@example.com,+912340016098,E-commerce,Startup,Basic,Kolkata,West Bengal,India,2025-01-03,Active,27
+CUS_0427,Zenith Analytics Pvt Ltd,Fiyaz Deo,doranathan@example.net,+919068899974,Healthcare,Medium,Pro,Coimbatore,Tamil Nadu,India,2026-01-15,Active,97
+CUS_0428,Indus Solutions Pvt Ltd,Mohini Karpe,arin34@example.org,07419922029,E-commerce,Small,Pro,Lucknow,Uttar Pradesh,India,2025-09-01,Churned,26
+CUS_0429,Vertex Services Pvt Ltd,Libni Divan,sarinakshay@example.com,+915802376988,Logistics,Enterprise,Pro,Bhubaneswar,Odisha,India,2026-02-21,Active,66
+CUS_0430,TechNova Services Pvt Ltd,Ati Jha,tarak55@example.org,+910057089826,Manufacturing,Small,Enterprise,Chennai,Tamil Nadu,India,2024-12-25,Churned,89
+CUS_0431,Krishna Services Pvt Ltd,Bakhshi Goyal,zayandani@example.com,+919940727361,FinTech,Medium,Free,Chandigarh,Chandigarh,India,2026-07-24,Active,31
+CUS_0432,TechNova Technologies Pvt Ltd,Yatan Prabhakar,upasnasoni@example.org,7832915575,Logistics,Enterprise,Basic,Nagpur,Maharashtra,India,2026-06-30,Active,94
+CUS_0433,Nexora Systems Pvt Ltd,Urishilla Das,tnagarajan@example.net,2626286535,FinTech,Small,Enterprise,Ahmedabad,Gujarat,India,2026-04-15,Active,75
+CUS_0434,Astra Enterprises Pvt Ltd,Mekhala Dhillon,lchandra@example.org,+915943445918,SaaS,Startup,Pro,Mumbai,Maharashtra,India,2025-06-20,Active,35
+CUS_0435,Bharat Logistics Pvt Ltd,Krishna Chopra,patiljasmit@example.org,09711653474,EdTech,Medium,Free,Hyderabad,Telangana,India,2026-04-18,Active,42
+CUS_0436,Veda Systems Pvt Ltd,Chandresh Vig,woza@example.net,+916471306853,Manufacturing,Medium,Free,Delhi,Delhi,India,2024-12-27,Churned,28
+CUS_0437,Aarav Solutions Pvt Ltd,Chanchal More,hemalchakraborty@example.com,03809709746,EdTech,Small,Basic,Nagpur,Maharashtra,India,2026-09-15,Inactive,79
+CUS_0438,Nova Logistics Pvt Ltd,George Kata,pallagauri@example.com,+918911046125,SaaS,Startup,Pro,Chandigarh,Chandigarh,India,2025-06-20,Inactive,58
+CUS_0439,Urban Analytics Pvt Ltd,Dayamai Chowdhury,vrittimane@example.org,01080603086,EdTech,Medium,Enterprise,Indore,Madhya Pradesh,India,2025-10-15,Inactive,80
+CUS_0440,Prime Logistics Pvt Ltd,Nathan Shenoy,cganesh@example.com,+916703618819,IT Services,Medium,Pro,Noida,Uttar Pradesh,India,2026-02-19,Active,15
+CUS_0441,Indus Systems Pvt Ltd,Advik Tata,forum51@example.com,+910169881066,E-commerce,Medium,Free,Kolkata,West Bengal,India,2026-05-24,Active,81
+CUS_0442,Aarav Solutions Pvt Ltd,Harsh Modi,kashviacharya@example.org,2725917699,IT Services,Enterprise,Free,Delhi,Delhi,India,2025-04-28,Churned,35
+CUS_0443,Trinity Services Pvt Ltd,Noah Vaidya,onayak@example.com,+918880872607,Manufacturing,Small,Pro,Lucknow,Uttar Pradesh,India,2025-06-27,Active,72
+CUS_0444,Zenith Analytics Pvt Ltd,Advaith Sethi,rkorpal@example.org,+915624527039,IT Services,Medium,Enterprise,Nagpur,Maharashtra,India,2025-04-04,Active,32
+CUS_0445,Krishna Industries Pvt Ltd,Tanvi Soman,pradhanmitali@example.org,8390518677,E-commerce,Startup,Free,Kolkata,West Bengal,India,2026-04-18,Active,66
+CUS_0446,Zenith Enterprises Pvt Ltd,Fariq Parsa,yashicazacharia@example.org,2901487357,E-commerce,Small,Basic,Ahmedabad,Gujarat,India,2025-02-11,Active,53
+CUS_0447,Urban Technologies Pvt Ltd,Girik Savant,brijesh60@example.org,+919749835490,IT Services,Startup,Enterprise,Gurugram,Haryana,India,2026-05-10,Inactive,85
+CUS_0448,Aarav Analytics Pvt Ltd,Ayaan Misra,bhardwajquincy@example.net,6695923993,Healthcare,Enterprise,Free,Chennai,Tamil Nadu,India,2025-09-24,Active,72
+CUS_0449,Vertex Innovations Pvt Ltd,Chasmum Bava,jagatwable@example.com,+915088115577,IT Services,Enterprise,Free,Delhi,Delhi,India,2026-08-18,Inactive,47
+CUS_0450,Veda Logistics Pvt Ltd,Dominic Mangal,kkashyap@example.org,+915621909014,D2C,Startup,Basic,Bengaluru,Karnataka,India,2026-10-31,Active,85
+CUS_0451,Bharat Innovations Pvt Ltd,Rachita Mall,dutthenry@example.com,2950005478,EdTech,Startup,Enterprise,Kochi,Kerala,India,2025-03-30,Churned,100
+CUS_0452,Astra Labs Pvt Ltd,Amaira Krishna,sanya00@example.org,+912920397883,Logistics,Small,Free,Kochi,Kerala,India,2025-12-24,Active,9
+CUS_0453,Trinity Innovations Pvt Ltd,Timothy Prakash,kashish19@example.com,+917100413441,SaaS,Enterprise,Basic,Bhubaneswar,Odisha,India,2026-08-23,Active,84
+CUS_0454,Mahadev Systems Pvt Ltd,Chameli Hora,doctorchakrika@example.net,02678333876,IT Services,Medium,Pro,Pune,Maharashtra,India,2025-05-16,Active,68
+CUS_0455,Nova Solutions Pvt Ltd,Lekha Bhatia,keerpooja@example.net,+912198703134,Healthcare,Enterprise,Free,Lucknow,Uttar Pradesh,India,2026-08-27,Churned,86
+CUS_0456,Aarav Innovations Pvt Ltd,Akshay Bir,wakeeta13@example.net,02274928276,Retail,Medium,Pro,Coimbatore,Tamil Nadu,India,2025-03-19,Active,91
+CUS_0457,TechNova Innovations Pvt Ltd,Aishani Bedi,shivanisoni@example.org,04079010361,E-commerce,Enterprise,Basic,Kochi,Kerala,India,2026-01-10,Active,2
+CUS_0458,Mahadev Technologies Pvt Ltd,Chatresh Sabharwal,chowdhurydevansh@example.com,6241948086,D2C,Startup,Basic,Hyderabad,Telangana,India,2025-02-11,Active,15
+CUS_0459,Veda Systems Pvt Ltd,Gaurika Gupta,yatinsunder@example.net,+915556153032,IT Services,Startup,Free,Pune,Maharashtra,India,2025-05-11,Active,78
+CUS_0460,Bharat Industries Pvt Ltd,Umang Yogi,eta95@example.net,+910189431624,Manufacturing,Medium,Basic,Ahmedabad,Gujarat,India,2025-01-06,Active,94
+CUS_0461,Indus Enterprises Pvt Ltd,Ayaan Aurora,dayamaisaxena@example.org,+913099277690,Healthcare,Startup,Free,Mumbai,Maharashtra,India,2025-02-04,Active,62
+CUS_0462,Shree Industries Pvt Ltd,Yashica Dua,sachi22@example.org,2596131277,Logistics,Medium,Enterprise,Bhubaneswar,Odisha,India,2025-06-20,Active,65
+CUS_0463,Nova Logistics Pvt Ltd,Balendra Kade,gargjanya@example.com,+918924635351,Healthcare,Small,Free,Noida,Uttar Pradesh,India,2026-03-27,Active,12
+CUS_0464,Trinity Technologies Pvt Ltd,Jagdish Chanda,wshere@example.org,3857245071,SaaS,Startup,Pro,Gurugram,Haryana,India,2026-08-16,Active,34
+CUS_0465,Indus Services Pvt Ltd,Amaira Subramanian,iyengarvedant@example.com,7233139983,Manufacturing,Medium,Pro,Lucknow,Uttar Pradesh,India,2026-10-09,Inactive,96
+CUS_0466,Trinity Labs Pvt Ltd,Ranveer Baria,ojasvi58@example.net,+910877013082,D2C,Small,Enterprise,Kolkata,West Bengal,India,2025-02-01,Active,69
+CUS_0467,Aarav Innovations Pvt Ltd,Avi Minhas,vrindamitra@example.com,+919569548987,E-commerce,Startup,Pro,Delhi,Delhi,India,2026-02-13,Active,72
+CUS_0468,Nova Innovations Pvt Ltd,Lopa Dani,qarin60@example.net,3340640934,Manufacturing,Enterprise,Enterprise,Hyderabad,Telangana,India,2025-08-02,Active,58
+CUS_0469,Sankalp Solutions Pvt Ltd,Qadim Peri,jeevika66@example.com,04652350349,SaaS,Enterprise,Pro,Chandigarh,Chandigarh,India,2026-01-25,Active,78
+CUS_0470,Prime Solutions Pvt Ltd,Teerth Golla,hzachariah@example.com,+916153118805,E-commerce,Small,Pro,Indore,Madhya Pradesh,India,2025-08-05,Active,68
+CUS_0471,Nova Industries Pvt Ltd,Daksh Lad,nagarajanzaitra@example.net,04935194564,IT Services,Startup,Enterprise,Bhubaneswar,Odisha,India,2025-11-28,Active,97
+CUS_0472,Mahadev Labs Pvt Ltd,Indrajit Mandal,npandey@example.org,09172335812,FinTech,Medium,Basic,Noida,Uttar Pradesh,India,2025-06-19,Active,10
+CUS_0473,Krishna Enterprises Pvt Ltd,Nitara Bahri,jagvigala@example.net,0858587220,IT Services,Enterprise,Free,Indore,Madhya Pradesh,India,2025-05-02,Active,4
+CUS_0474,Trinity Solutions Pvt Ltd,Harinakshi Dugar,parth16@example.com,+918557141362,EdTech,Enterprise,Pro,Chandigarh,Chandigarh,India,2026-05-23,Churned,73
+CUS_0475,TechNova Labs Pvt Ltd,Vrinda Chopra,qnayar@example.org,3974151371,E-commerce,Enterprise,Pro,Hyderabad,Telangana,India,2025-10-27,Active,46
+CUS_0476,Astra Analytics Pvt Ltd,Sai Krishna,wallajack@example.com,03113452396,Logistics,Enterprise,Pro,Nagpur,Maharashtra,India,2026-10-05,Active,65
+CUS_0477,Zenith Enterprises Pvt Ltd,Upasna Ranganathan,mitalisha@example.org,6949686316,Healthcare,Small,Pro,Nagpur,Maharashtra,India,2026-10-17,Active,66
+CUS_0478,Mahadev Labs Pvt Ltd,Lekha Dash,ndugar@example.org,7734503700,Healthcare,Small,Pro,Mysuru,Karnataka,India,2026-09-01,Active,24
+CUS_0479,Urban Systems Pvt Ltd,Dakshesh Atwal,ishitanori@example.org,08543249914,Healthcare,Medium,Free,Hyderabad,Telangana,India,2026-04-04,Active,66
+CUS_0480,Nexora Labs Pvt Ltd,Nathaniel Thaman,tkakar@example.net,7766219254,E-commerce,Startup,Basic,Kolkata,West Bengal,India,2025-05-19,Active,15
+CUS_0481,Indus Services Pvt Ltd,Hritik Prashad,khuranawarinder@example.org,2109481933,SaaS,Medium,Pro,Bengaluru,Karnataka,India,2026-01-18,Active,83
+CUS_0482,Indus Systems Pvt Ltd,Yachana Tella,grau@example.com,+912043600993,Healthcare,Enterprise,Enterprise,Gurugram,Haryana,India,2026-04-13,Active,31
+CUS_0483,Vertex Enterprises Pvt Ltd,Widisha Kaur,nayakrehaan@example.net,04375679276,EdTech,Medium,Enterprise,Gurugram,Haryana,India,2026-10-29,Inactive,70
+CUS_0484,Zenith Analytics Pvt Ltd,Chakradev Kara,zreddy@example.org,2203842885,Retail,Small,Enterprise,Nagpur,Maharashtra,India,2025-10-30,Inactive,29
+CUS_0485,Mahadev Innovations Pvt Ltd,Baghyawati Chandran,jasmitpau@example.net,+910377354511,EdTech,Enterprise,Pro,Surat,Gujarat,India,2026-03-30,Churned,28
+CUS_0486,Aarav Analytics Pvt Ltd,Gautami Devan,ishitasachdeva@example.net,3313432749,EdTech,Startup,Free,Kolkata,West Bengal,India,2026-05-02,Active,61
+CUS_0487,Veda Solutions Pvt Ltd,Avni Reddy,nimratbalasubramanian@example.com,03798088274,Logistics,Small,Enterprise,Surat,Gujarat,India,2026-05-11,Active,99
+CUS_0488,BluePeak Technologies Pvt Ltd,Guneet Reddy,wkhare@example.org,+914298792807,Retail,Enterprise,Pro,Bengaluru,Karnataka,India,2026-03-16,Active,53
+CUS_0489,Indus Industries Pvt Ltd,Xiti Sharaf,ryan93@example.org,+919679142145,D2C,Medium,Free,Bengaluru,Karnataka,India,2026-09-01,Active,5
+CUS_0490,Prime Labs Pvt Ltd,Krisha Ramanathan,rajuekaraj@example.org,04461558147,E-commerce,Enterprise,Basic,Noida,Uttar Pradesh,India,2025-01-11,Active,40
+CUS_0491,Trinity Analytics Pvt Ltd,Amol Varughese,ochopra@example.com,5816692739,Logistics,Small,Free,Indore,Madhya Pradesh,India,2026-06-22,Active,94
+CUS_0492,Indus Solutions Pvt Ltd,Balveer Sen,srivastavanilima@example.com,06912407765,EdTech,Medium,Free,Kolkata,West Bengal,India,2025-06-22,Active,62
+CUS_0493,Prime Industries Pvt Ltd,Warda Shankar,nisha90@example.org,+912258370371,FinTech,Startup,Free,Kochi,Kerala,India,2025-08-20,Active,68
+CUS_0494,Krishna Logistics Pvt Ltd,Girindra Sagar,ykashyap@example.org,00151486905,Manufacturing,Enterprise,Enterprise,Surat,Gujarat,India,2025-07-22,Active,29
+CUS_0495,Trinity Logistics Pvt Ltd,Chandani Rai,sarnarachit@example.org,04654438157,D2C,Medium,Pro,Lucknow,Uttar Pradesh,India,2026-08-26,Active,93
+CUS_0496,Astra Systems Pvt Ltd,Bahadurjit Yogi,jack12@example.org,03920099793,D2C,Startup,Free,Kolkata,West Bengal,India,2025-05-18,Active,20
+CUS_0497,Shree Industries Pvt Ltd,Hemangini Dass,vedant26@example.net,+916022237139,Manufacturing,Medium,Free,Ahmedabad,Gujarat,India,2025-03-20,Active,29
+CUS_0498,Krishna Analytics Pvt Ltd,Prisha Bath,maanas92@example.net,6246079601,Healthcare,Small,Enterprise,Hyderabad,Telangana,India,2025-01-28,Active,58
+CUS_0499,Zenith Services Pvt Ltd,Tanay Kade,vargheseazad@example.org,09403161383,Retail,Startup,Enterprise,Delhi,Delhi,India,2026-03-28,Active,19
+CUS_0500,Zenith Solutions Pvt Ltd,Ryan Garg,janaki46@example.com,+916856331166,Logistics,Enterprise,Free,Bengaluru,Karnataka,India,2025-07-01,Active,55

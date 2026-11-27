@@ -1,0 +1,13 @@
+agent_id,name,team,role
+AGT_001,Aryan Maharaj,Billing,Supervisor
+AGT_002,Udant Dewan,Billing,Agent
+AGT_003,Gagan Sami,Billing,Agent
+AGT_004,Ayushman Chander,Technical,Supervisor
+AGT_005,Viraj Tiwari,Technical,Agent
+AGT_006,Rushil Saini,Technical,Agent
+AGT_007,Saumya Mall,Technical,Agent
+AGT_008,Nathaniel Sami,Support,Supervisor
+AGT_009,Arunima Dugal,Support,Agent
+AGT_010,Gayathri Chaudry,Customer Success,Supervisor
+AGT_011,Lajita Chatterjee,Customer Success,Agent
+AGT_012,Hemangini Lalla,Customer Success,Agent
